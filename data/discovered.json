@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-24T15:21:46.440Z",
+ "updated": "2026-12-25T15:35:33.065Z",
  "venues": [
-  {
-   "name": "Hamzo Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hamzo-sushi",
-   "rating": 9.6,
-   "tags": [
-    "asiatiskt",
-    "fisk",
-    "japanskt"
-   ],
-   "estimate": 30,
-   "address": "Årstavägen 65",
-   "pos": {
-    "lat": 59.297286,
-    "lon": 18.0493771
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
   {
    "name": "McDonald's Årsta",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-arsta",
@@ -27,30 +10,30 @@
     "fried chicken",
     "hamburgare"
    ],
-   "estimate": 25,
+   "estimate": 30,
    "address": "Sockenvägen 1",
    "pos": {
     "lat": 59.286582,
     "lon": 18.049034
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
-   "name": "MAX Stockholm - Medborgarplatsen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-hamburgare-medborgarplatsen",
-   "rating": 7.4,
+   "name": "Deli Italia Årsta",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/deli-italia-arsta",
+   "rating": 8.8,
    "tags": [
     "burger",
-    "efterrätt",
-    "hamburgare"
+    "kebab",
+    "pasta"
    ],
    "estimate": 30,
-   "address": "Götgatan 41",
+   "address": "Johanneshovsvägen 141",
    "pos": {
-    "lat": 59.315509,
-    "lon": 18.072884
+    "lat": 59.2928432,
+    "lon": 18.059138
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
    "name": "Sushi Yama Stockholm - Gullmarsplan",
@@ -61,13 +44,13 @@
     "bowl",
     "japanskt"
    ],
-   "estimate": 40,
+   "estimate": 55,
    "address": "Gullmarsplan 4",
    "pos": {
     "lat": 59.2985265,
     "lon": 18.0790265
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
    "name": "Cizgara Kolgrill Årsta",
@@ -84,23 +67,24 @@
     "lat": 59.2952505,
     "lon": 18.0432356
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
-   "name": "KFC Liljeholmen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kfc-liljeholmen",
-   "rating": 7.2,
+   "name": "Bengal Bites",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bengal-bites",
+   "rating": 9.4,
    "tags": [
-    "fried chicken",
-    "kyckling"
+    "indiskt",
+    "ris",
+    "curry"
    ],
-   "estimate": 25,
-   "address": "Liljeholmstorget 7, Stockholm, Sweden",
+   "estimate": 20,
+   "address": "Sköntorpsvägen 80",
    "pos": {
-    "lat": 59.309777,
-    "lon": 18.022426
+    "lat": 59.3000532,
+    "lon": 18.0570539
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
    "name": "Burger King Årsta",
@@ -111,30 +95,316 @@
     "kyckling",
     "hamburgare"
    ],
-   "estimate": 30,
+   "estimate": 35,
    "address": "Marknadsvägen 6",
    "pos": {
     "lat": 59.295659,
     "lon": 18.03384
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
-   "name": "Lilla Mae Thai Ringvägen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lilla-mae-thai-ringvgen",
-   "rating": 7.4,
+   "name": "Bamses Pizzeria Grill & Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bamses-pizzeria-grill-kebab",
+   "rating": 8,
    "tags": [
-    "thai",
-    "wok",
-    "nudlar"
+    "falafel",
+    "glass",
+    "kebab"
    ],
    "estimate": 30,
-   "address": "Ringvägen 117, Stockholm, Sweden",
+   "address": "Grafikvägen 1",
    "pos": {
-    "lat": 59.3078776,
-    "lon": 18.0754022
+    "lat": 59.2976273,
+    "lon": 18.0795724
    },
-   "seen": "2026-12-24T15:21:46.440Z"
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "MAX Stockholm - Medborgarplatsen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-hamburgare-medborgarplatsen",
+   "rating": 7.4,
+   "tags": [
+    "burger",
+    "efterrätt",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "Götgatan 41",
+   "pos": {
+    "lat": 59.315509,
+    "lon": 18.072884
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Gullmarsplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-gullmarsplan",
+   "rating": 8.6,
+   "tags": [
+    "amerikansk",
+    "bbq",
+    "burger"
+   ],
+   "estimate": 35,
+   "address": "Gullmarsvägen 2",
+   "pos": {
+    "lat": 59.2988179,
+    "lon": 18.0785753
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "KFC Liljeholmen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kfc-liljeholmen",
+   "rating": 7.2,
+   "tags": [
+    "fried chicken",
+    "kyckling"
+   ],
+   "estimate": 35,
+   "address": "Liljeholmstorget 7, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.309777,
+    "lon": 18.022426
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Ask Döner",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/ask-dner",
+   "rating": 8.8,
+   "tags": [
+    "kebab",
+    "döner",
+    "pizza"
+   ],
+   "estimate": 30,
+   "address": "Johanneshovsvägen 92",
+   "pos": {
+    "lat": 59.2935859,
+    "lon": 18.0594443
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Kransen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-kransen",
+   "rating": 9,
+   "tags": [
+    "europeiskt",
+    "italienskt",
+    "medelhavet"
+   ],
+   "estimate": 40,
+   "address": "Tegelbruksvägen 4",
+   "pos": {
+    "lat": 59.302348,
+    "lon": 18.0148918
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Deshi Kök",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/deshi-kk",
+   "rating": 8.8,
+   "tags": [
+    "kyckling",
+    "indiskt",
+    "vegetarisk"
+   ],
+   "estimate": 30,
+   "address": "Gullmarsplan 3",
+   "pos": {
+    "lat": 59.2984952,
+    "lon": 18.0803288
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Krubb Telefonplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/krubb-telefonplan",
+   "rating": 8.8,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "milkshake"
+   ],
+   "estimate": 40,
+   "address": "Telefonvägen 22",
+   "pos": {
+    "lat": 59.2983787,
+    "lon": 17.9948019
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Märtas Krog & Pizza",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mrtas-krog-pizza-sthlm",
+   "rating": 8.2,
+   "tags": [
+    "kyckling",
+    "kebab",
+    "pasta"
+   ],
+   "estimate": 25,
+   "address": "Malgomajvägen 10-12",
+   "pos": {
+    "lat": 59.2993147,
+    "lon": 18.0337905
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Indian Garden Liljeholmen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/indian-garden-1",
+   "rating": 6.6,
+   "tags": [
+    "indiskt"
+   ],
+   "estimate": 30,
+   "address": "Sjövikstorget 10",
+   "pos": {
+    "lat": 59.30795217,
+    "lon": 18.02865028
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Zoro Kolgrill Turkisk Resturang",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zoro-kolgrill-turkisk-resturang-stockholm",
+   "rating": 7.6,
+   "tags": [
+    "falafel",
+    "grill",
+    "kebab"
+   ],
+   "estimate": 30,
+   "address": "Hammarby allé 57, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3033608,
+    "lon": 18.0900544
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pepe Nero Västberga",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pepe-nero-vstberga",
+   "rating": 9.2,
+   "tags": [
+    "pasta",
+    "pizza",
+    "fisk"
+   ],
+   "estimate": 35,
+   "address": "Tivolivägen 2",
+   "pos": {
+    "lat": 59.295089,
+    "lon": 18.0050633
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tezukuri Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tezukuri-sushi",
+   "rating": 8.2,
+   "tags": [
+    "asiatiskt",
+    "bento",
+    "japanskt"
+   ],
+   "estimate": 30,
+   "address": "Hammarby kaj 38",
+   "pos": {
+    "lat": 59.305496,
+    "lon": 18.09152
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mae Thai Gullmarsplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mae-thai-gullmarsplan",
+   "rating": 7.8,
+   "tags": [
+    "asiatiskt",
+    "fried chicken",
+    "fried rice"
+   ],
+   "estimate": 35,
+   "address": "Gullmarsplan 1",
+   "pos": {
+    "lat": 59.2987905,
+    "lon": 18.0797422
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tbilisis Hörna",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tbilisis-hrna",
+   "rating": 8.2,
+   "tags": [
+    "grill",
+    "sallad",
+    "gryta"
+   ],
+   "estimate": 30,
+   "address": "Olaus Magnus väg 14",
+   "pos": {
+    "lat": 59.2980607,
+    "lon": 18.088177
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Taco Bar Hammarby Kaj",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-hammaryby-kaj",
+   "rating": 8,
+   "tags": [
+    "burrito",
+    "mexikansk",
+    "taco"
+   ],
+   "estimate": 40,
+   "address": "Hammarby kaj 8A",
+   "pos": {
+    "lat": 59.303173,
+    "lon": 18.082313
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Babas Högdalen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/babas-hgdalen",
+   "rating": 8,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "glass"
+   ],
+   "estimate": 40,
+   "address": "Högdalsgången 20",
+   "pos": {
+    "lat": 59.263828,
+    "lon": 18.041951
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Brödernas Liljeholmskajen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brodernas-by-bankomat",
+   "rating": 7.2,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "glass"
+   ],
+   "estimate": 35,
+   "address": "Sjövikskajen 24",
+   "pos": {
+    "lat": 59.306706,
+    "lon": 18.033406
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
   },
   {
    "name": "Efendi Västberga - Kolgrill och Kebab",
@@ -150,6 +420,2720 @@
    "pos": {
     "lat": 59.291569,
     "lon": 18.0122105
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Söder",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-sder",
+   "rating": 9.2,
+   "tags": [
+    "pizza",
+    "kebab"
+   ],
+   "estimate": 35,
+   "address": "Björngårdsgatan 13",
+   "pos": {
+    "lat": 59.3162534,
+    "lon": 18.0659569
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Naree Thai",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/naree-thai",
+   "rating": 9,
+   "tags": [
+    "asiatiskt",
+    "ris",
+    "thai"
+   ],
+   "estimate": 40,
+   "address": "Tegelbruksvägen 18",
+   "pos": {
+    "lat": 59.3032673,
+    "lon": 18.0124229
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pepe Nero Årstadal",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pepe-nero-rstadal",
+   "rating": 8.2,
+   "tags": [
+    "fisk",
+    "italienskt",
+    "pasta"
+   ],
+   "estimate": 35,
+   "address": "Sjöviksvägen 70",
+   "pos": {
+    "lat": 59.30605255,
+    "lon": 18.03262607
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "DIN-DIN Club Liljeholmen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-din-club-liljeholmen",
+   "rating": 8.4,
+   "tags": [
+    "sushi",
+    "bowl",
+    "vegetarisk"
+   ],
+   "estimate": 40,
+   "address": "Sjövikstorget 8",
+   "pos": {
+    "lat": 59.3081168,
+    "lon": 18.02917
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Noshi Sushi Wok",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/noshi-sushi-wok-stlm",
+   "rating": 9,
+   "tags": [
+    "asiatiskt",
+    "ris",
+    "sushi"
+   ],
+   "estimate": 35,
+   "address": "Fyrskeppsvägen 23",
+   "pos": {
+    "lat": 59.2885362,
+    "lon": 18.1025928
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Ellora",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-ellora",
+   "rating": 8.6,
+   "tags": [
+    "indiskt",
+    "curry",
+    "asiatiskt"
+   ],
+   "estimate": 40,
+   "address": "Hornsgatan 85",
+   "pos": {
+    "lat": 59.3170759,
+    "lon": 18.0491126
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Hjälmaren",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-hjlmaren",
+   "rating": 9.2,
+   "tags": [
+    "pasta",
+    "grill",
+    "stek"
+   ],
+   "estimate": 25,
+   "address": "Hjälmarsvägen 43",
+   "pos": {
+    "lat": 59.2966776,
+    "lon": 18.0526135
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "LuLu Poké & Sushi Telefonplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lulu-sushi-pok-bar",
+   "rating": 8.8,
+   "tags": [
+    "asiatiskt",
+    "bowl",
+    "japanskt"
+   ],
+   "estimate": 40,
+   "address": "Tellusborgsvägen 77A",
+   "pos": {
+    "lat": 59.297933,
+    "lon": 18.002241
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Presto Grillen Västberga",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/presto-grillen-vastberga",
+   "rating": 9,
+   "tags": [
+    "grill",
+    "kebab",
+    "hamburgare"
+   ],
+   "estimate": 30,
+   "address": "Tivolivägen 2, 126 31 Hägersten",
+   "pos": {
+    "lat": 59.295096,
+    "lon": 18.00506
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Korvbyrån Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/korvbyran-sodermalm-1",
+   "rating": null,
+   "tags": [
+    "korv",
+    "wrap",
+    "street food"
+   ],
+   "estimate": 30,
+   "address": "Vartoftagatan 49",
+   "pos": {
+    "lat": 59.3116721,
+    "lon": 18.0737356
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "PONG Henriksdal",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pong-henriksdal",
+   "rating": 8.8,
+   "tags": [
+    "asiatiskt",
+    "dim sum",
+    "fisk"
+   ],
+   "estimate": 40,
+   "address": "Jan Inghes Torg 42",
+   "pos": {
+    "lat": 59.30966,
+    "lon": 18.10195
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Eatnam Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/eatnam-sdermalm",
+   "rating": 7.8,
+   "tags": [
+    "pho",
+    "nudlar",
+    "asiatiskt"
+   ],
+   "estimate": 45,
+   "address": "Sankt Paulsgatan 2",
+   "pos": {
+    "lat": 59.3185974,
+    "lon": 18.0701553
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Veloce Pizza Napoletana",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/veloce-pizza-napoletana-2",
+   "rating": 8.6,
+   "tags": [
+    "italienskt",
+    "medelhavet",
+    "pizza"
+   ],
+   "estimate": 35,
+   "address": "Kabelverksgatan 23",
+   "pos": {
+    "lat": 59.2820039,
+    "lon": 18.0026482
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mr Bun Gullmarsplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mr-bun-gullmarsplan-1",
+   "rating": null,
+   "tags": [
+    "kyckling",
+    "hamburgare"
+   ],
+   "estimate": 30,
+   "pos": {
+    "lat": 59.294796,
+    "lon": 18.07375
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Gyrella",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gyrella",
+   "rating": 8,
+   "tags": [
+    "grekisk",
+    "sallad",
+    "falafel"
+   ],
+   "estimate": 25,
+   "address": "Götgatan 93",
+   "pos": {
+    "lat": 59.308689,
+    "lon": 18.075892
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "El Birria Express",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/el-birria-kungens-kurva",
+   "rating": 8.8,
+   "tags": [
+    "mexikansk",
+    "taco",
+    "tortilla"
+   ],
+   "estimate": 40,
+   "address": "Fatburs Brunnsgata 19",
+   "pos": {
+    "lat": 59.3143407,
+    "lon": 18.0684367
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Sushi Natu Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-natu-sdermalm",
+   "rating": 8.6,
+   "tags": [
+    "fisk",
+    "fried rice",
+    "japanskt"
+   ],
+   "estimate": 30,
+   "address": "Rosenlundsgatan 25",
+   "pos": {
+    "lat": 59.3127225,
+    "lon": 18.0578759
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizza Punks",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizza-punkss",
+   "rating": 7.8,
+   "tags": [
+    "europeiskt",
+    "italienskt",
+    "pizza"
+   ],
+   "estimate": 35,
+   "address": "Olaus Magnus väg 17a",
+   "pos": {
+    "lat": 59.2985086,
+    "lon": 18.0894244
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Lampans Thai-Food",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lampans-thai-food",
+   "rating": 9.6,
+   "tags": [
+    "asiatiskt",
+    "thai",
+    "wok"
+   ],
+   "estimate": 40,
+   "address": "Tidaholmsplan 21",
+   "pos": {
+    "lat": 59.2941102,
+    "lon": 18.1029572
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Janka Poke Bowl & Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/janka-poke-bowl-sushi",
+   "rating": 9.2,
+   "tags": [
+    "sushi",
+    "asiatiskt",
+    "ris"
+   ],
+   "estimate": 45,
+   "address": "Bondegatan 71B",
+   "pos": {
+    "lat": 59.3133668,
+    "lon": 18.0941211
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Fellini",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-fellini",
+   "rating": 8.8,
+   "tags": [
+    "burger",
+    "pasta",
+    "pizza"
+   ],
+   "estimate": 40,
+   "address": "Midsommarvägen 11",
+   "pos": {
+    "lat": 59.300672,
+    "lon": 18.0120502
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mr Bowl Högdalen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mr-bowl-hgdalen",
+   "rating": 8.8,
+   "tags": [
+    "asiatiskt",
+    "bowl",
+    "japanskt"
+   ],
+   "estimate": 40,
+   "address": "Högdalsgången 17",
+   "pos": {
+    "lat": 59.2636501,
+    "lon": 18.0407102
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Sushibar Masahiro Västberga",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushibar-masahiro",
+   "rating": 9.2,
+   "tags": [
+    "asiatiskt",
+    "japanskt",
+    "ris"
+   ],
+   "estimate": 45,
+   "address": "Tellusborgsvägen 73a",
+   "pos": {
+    "lat": 59.2982638,
+    "lon": 18.0025893
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tullfritt Söder",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/captain-burger-1",
+   "rating": 7.8,
+   "tags": [
+    "falafel",
+    "hamburgare",
+    "kebab"
+   ],
+   "estimate": 30,
+   "address": "Gullmarsplan 1B, 121 40, Stockholm, SWE",
+   "pos": {
+    "lat": 59.29868403,
+    "lon": 18.079828
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tumi Sushi Årsta",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/umami-sushii",
+   "rating": 8.6,
+   "tags": [
+    "sushi",
+    "japanskt",
+    "ris"
+   ],
+   "estimate": 30,
+   "address": "Johanneshovsvägen 155",
+   "pos": {
+    "lat": 59.2924755,
+    "lon": 18.0585431
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pino Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pino-pizzeria",
+   "rating": 8.2,
+   "tags": [
+    "kebab",
+    "pasta",
+    "pizza"
+   ],
+   "estimate": 35,
+   "address": "Nioörtsvägen 26",
+   "pos": {
+    "lat": 59.301496,
+    "lon": 18.01614
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bella Vita - Stockholm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bella-vita-stockholm",
+   "rating": null,
+   "tags": [
+    "italienskt",
+    "pizza",
+    "medelhavet"
+   ],
+   "estimate": 35,
+   "address": "Hammarby allé 24",
+   "pos": {
+    "lat": 59.3028353,
+    "lon": 18.0894235
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mums Burgers",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mums-burgers",
+   "rating": 8.8,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "korv"
+   ],
+   "estimate": 45,
+   "address": "Hägerstensvägen 130",
+   "pos": {
+    "lat": 59.3057254,
+    "lon": 18.0008671
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Tallkrogen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-tallkrogen",
+   "rating": 8.4,
+   "tags": [
+    "falafel",
+    "italienskt",
+    "kebab"
+   ],
+   "estimate": 40,
+   "address": "Tallkrogsplan 93",
+   "pos": {
+    "lat": 59.2721234,
+    "lon": 18.0837789
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Oliven Due Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/oliven-due-pizzeria",
+   "rating": 8,
+   "tags": [
+    "italienskt",
+    "kebab",
+    "pizza"
+   ],
+   "estimate": 35,
+   "address": "Östgötagatan 95",
+   "pos": {
+    "lat": 59.3069962,
+    "lon": 18.0804316
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Vår Pizza Aspudden",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-aspudden",
+   "rating": 7.6,
+   "tags": [
+    "pizza"
+   ],
+   "estimate": 35,
+   "address": "Erik Segersällsväg 1",
+   "pos": {
+    "lat": 59.3058992,
+    "lon": 18.0011785
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Trafiket24",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/trafiket24",
+   "rating": 7.6,
+   "tags": [
+    "grill",
+    "kebab",
+    "pita"
+   ],
+   "estimate": 30,
+   "address": "Gullmarsplan 1",
+   "pos": {
+    "lat": 59.299081,
+    "lon": 18.081435
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Burger Mansion Högdalen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/burger-mansion-bandhagen",
+   "rating": 8,
+   "tags": [
+    "burger",
+    "amerikansk"
+   ],
+   "estimate": 50,
+   "address": "Harpsundsvägen 18",
+   "pos": {
+    "lat": 59.264999,
+    "lon": 18.04764
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bapuji Indisk Restaurang",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bapuji-indisk-restaurang",
+   "rating": 9.6,
+   "tags": [
+    "indiskt",
+    "ris",
+    "curry"
+   ],
+   "estimate": 40,
+   "address": "Älvsjövägen 2",
+   "pos": {
+    "lat": 59.278286,
+    "lon": 18.0064655
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Margherita Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/margherita-pizzeria-sthlm",
+   "rating": 8.6,
+   "tags": [
+    "italienskt",
+    "pizza",
+    "pasta"
+   ],
+   "estimate": 30,
+   "address": "ÖSTBERGATORGET 19",
+   "pos": {
+    "lat": 59.2887796,
+    "lon": 18.033164
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Falloumi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/falloumis",
+   "rating": 8.4,
+   "tags": [
+    "bowl",
+    "falafel",
+    "vegetarisk"
+   ],
+   "estimate": 30,
+   "address": "Ringvägen 127",
+   "pos": {
+    "lat": 59.3081798,
+    "lon": 18.0778008
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Backstreet Pub & Restaurang",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/backstreet-pub-restaurang",
+   "rating": 7.2,
+   "tags": [
+    "amerikansk",
+    "hamburgare",
+    "italienskt"
+   ],
+   "estimate": 30,
+   "address": "Konstgjutarvägen 42",
+   "pos": {
+    "lat": 59.294796,
+    "lon": 18.0737499
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Shanti Soft Corner",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/shanti-soft-corner",
+   "rating": 9,
+   "tags": [
+    "indiskt",
+    "vegetarisk"
+   ],
+   "estimate": 40,
+   "address": "Södermalms Allé 34",
+   "pos": {
+    "lat": 59.31343411,
+    "lon": 18.06833267
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mormors Lilla Kök - Stockholm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mormors-lilla-kok-stockholm",
+   "rating": null,
+   "tags": [
+    "amerikansk",
+    "burger",
+    "hamburgare"
+   ],
+   "estimate": 30,
+   "address": "Rosenlundsgatan 23",
+   "pos": {
+    "lat": 59.3129465,
+    "lon": 18.057756
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Stekpannan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-stekpannan-1",
+   "rating": null,
+   "tags": [
+    "italienskt",
+    "medelhavet",
+    "pasta"
+   ],
+   "estimate": 25,
+   "address": "Fatburs Brunnsgata 14 NB",
+   "pos": {
+    "lat": 59.3132903,
+    "lon": 18.0635938
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Lokanta Kolgrill & Meze",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lokanta-kolgrill-meze",
+   "rating": 8.6,
+   "tags": [
+    "mellanöstern",
+    "bbq"
+   ],
+   "estimate": 40,
+   "address": "Kristallvägen 9",
+   "pos": {
+    "lat": 59.2899719,
+    "lon": 17.9987254
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tellus Pizza",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tellus-pizza",
+   "rating": 8.2,
+   "tags": [
+    "pizza",
+    "pasta",
+    "kebab"
+   ],
+   "estimate": 45,
+   "address": "Vattenledningsvägen 57",
+   "pos": {
+    "lat": 59.3020096,
+    "lon": 18.0082369
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "DG's Fastfood",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/dg-s-fastfood-8",
+   "rating": 8.8,
+   "tags": [
+    "pizza",
+    "falafel",
+    "sallad"
+   ],
+   "estimate": 40,
+   "address": "Sofielundsvägen 25, 121 30",
+   "pos": {
+    "lat": 59.2895244,
+    "lon": 18.0941596
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Le Kebab Hammarby Sjöstad",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/le-kebab-hammarby-sjstad",
+   "rating": 6.6,
+   "tags": [
+    "kebab",
+    "falafel",
+    "mellanöstern"
+   ],
+   "estimate": 40,
+   "address": "Hammarby allé 151, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3029278,
+    "lon": 18.1010699
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Gröndal Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/grndal-sushi",
+   "rating": 9.6,
+   "tags": [
+    "sushi",
+    "asiatiskt",
+    "japanskt"
+   ],
+   "estimate": 35,
+   "address": "Gröndalsvägen 23",
+   "pos": {
+    "lat": 59.3158779,
+    "lon": 18.0135424
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Zaza Pizza Bar & Kök",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zaza-pizza-bar-kok",
+   "rating": null,
+   "tags": [
+    "italienskt",
+    "medelhavet",
+    "pizza"
+   ],
+   "estimate": 30,
+   "address": "Bäckaskiftsvägen 7",
+   "pos": {
+    "lat": 59.2750722,
+    "lon": 18.0492067
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Ölstugan Tullen Hornstull",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lstugan-tullen-hornstull",
+   "rating": 9,
+   "tags": [
+    "schnitzel",
+    "vegetarisk",
+    "europeiskt"
+   ],
+   "estimate": 40,
+   "address": "Hornsgatan 143",
+   "pos": {
+    "lat": 59.3151834,
+    "lon": 18.0350085
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Galijen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/galijen",
+   "rating": 5.4,
+   "tags": [
+    "mellanöstern",
+    "kyckling"
+   ],
+   "estimate": 35,
+   "address": "Nioörtsvägen 36",
+   "pos": {
+    "lat": 59.3006666,
+    "lon": 18.0143594
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Thai House Wok Hornsgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-hornsgatan",
+   "rating": 8.6,
+   "tags": [
+    "asiatiskt",
+    "curry",
+    "thai"
+   ],
+   "estimate": 30,
+   "address": "Hornsgatan 67",
+   "pos": {
+    "lat": 59.3176247,
+    "lon": 18.0534692
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Din Napolitanska",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-napolitanska-soder",
+   "rating": 8.4,
+   "tags": [
+    "pizza",
+    "italienskt"
+   ],
+   "estimate": 35,
+   "address": "Långholmsgatan 27",
+   "pos": {
+    "lat": 59.3157739,
+    "lon": 18.0342897
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Melanie Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/melanie-pizzeria",
+   "rating": null,
+   "tags": [
+    "burger",
+    "falafel",
+    "italienskt"
+   ],
+   "estimate": 45,
+   "address": "Henriksdalsringen 123",
+   "pos": {
+    "lat": 59.3113748,
+    "lon": 18.1164687
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "99 Sushi & Ramen - Stockholm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/99-sushi-ramen-stockholm",
+   "rating": null,
+   "tags": [
+    "japanskt",
+    "ramen",
+    "sushi"
+   ],
+   "estimate": 35,
+   "address": "Kärrtorpsplan 34",
+   "pos": {
+    "lat": 59.2840963,
+    "lon": 18.1151692
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Zazha Asian Bistro & Bar",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zazha-asian-bistro-bar-1",
+   "rating": 7.4,
+   "tags": [
+    "asiatiskt",
+    "nudlar",
+    "soppa"
+   ],
+   "estimate": 35,
+   "address": "Medborgarplatsen 3, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3143437,
+    "lon": 18.0710133
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Fern & Fika",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/fern-fika",
+   "rating": 8.8,
+   "tags": [
+    "bageri",
+    "hälsa",
+    "vegan"
+   ],
+   "estimate": 30,
+   "address": "Långholmsgatan 11",
+   "pos": {
+    "lat": 59.3171219,
+    "lon": 18.033224
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Grillhörnan Fruängen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/grillhrnannn-frungen",
+   "rating": 9.6,
+   "tags": [
+    "burger",
+    "falafel",
+    "grill"
+   ],
+   "estimate": 40,
+   "address": "Fruängsgången 8",
+   "pos": {
+    "lat": 59.2857575,
+    "lon": 17.9652196
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Jerusalem Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/jerusalem-kebab",
+   "rating": 9,
+   "tags": [
+    "kebab",
+    "mellanöstern",
+    "falafel"
+   ],
+   "estimate": 30,
+   "address": "Götgatan 59",
+   "pos": {
+    "lat": 59.3133347,
+    "lon": 18.0740479
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Tellus Thai",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tellus-thai",
+   "rating": 9,
+   "tags": [
+    "curry",
+    "thai",
+    "wok"
+   ],
+   "estimate": 40,
+   "address": "Vattenledningsvägen 57",
+   "pos": {
+    "lat": 59.3019713,
+    "lon": 18.0081943
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Sayori Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-sayori-sthlm",
+   "rating": 9,
+   "tags": [
+    "sushi",
+    "asiatiskt",
+    "poke"
+   ],
+   "estimate": 40,
+   "address": "Majrovägen 6B",
+   "pos": {
+    "lat": 59.2617015,
+    "lon": 18.0821007
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Rasa - Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/rasa-sodermalm-1",
+   "rating": null,
+   "tags": [
+    "indiskt",
+    "kyckling"
+   ],
+   "estimate": 30,
+   "pos": {
+    "lat": 59.3084347,
+    "lon": 18.0757716
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Thai Lucky Take Away",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-lucky-take-away-1",
+   "rating": null,
+   "tags": [
+    "asiatiskt",
+    "thai",
+    "nudlar"
+   ],
+   "estimate": 45,
+   "address": "Örnsbergsvägen 2C",
+   "pos": {
+    "lat": 59.3054518,
+    "lon": 17.9888659
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Indira",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-indira",
+   "rating": null,
+   "tags": [
+    "indiskt",
+    "kyckling",
+    "ris"
+   ],
+   "estimate": 30,
+   "address": "Bondegatan 3B",
+   "pos": {
+    "lat": 59.312618,
+    "lon": 18.076426
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Falafelringen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/falafelringen-stockholm",
+   "rating": null,
+   "tags": [
+    "falafel",
+    "kebab",
+    "mellanöstern"
+   ],
+   "estimate": 30,
+   "address": "Ringvägen 141C, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3086817,
+    "lon": 18.0814027
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Kajsas på Kajen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kajsas-p-kajen",
+   "rating": 9.4,
+   "tags": [
+    "café",
+    "burger",
+    "sallad"
+   ],
+   "estimate": 40,
+   "address": "Tegelviksgatan 68",
+   "pos": {
+    "lat": 59.3082282,
+    "lon": 18.0972177
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Caffè Nero Götgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/caff-nero-gtgatan-deal",
+   "rating": 9.4,
+   "tags": [
+    "frukost",
+    "café",
+    "kaffe"
+   ],
+   "estimate": 40,
+   "address": "Götgatan 31",
+   "pos": {
+    "lat": 59.3166925,
+    "lon": 18.0725495
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bread & Buns Stora Essingen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bread-buns-stora-essingen",
+   "rating": 9,
+   "tags": [
+    "frukost",
+    "smörgås",
+    "smoothie"
+   ],
+   "estimate": 40,
+   "address": "Essingetorget 46",
+   "pos": {
+    "lat": 59.3203302,
+    "lon": 17.9876752
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Espresso House Götgatsbacken",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/espresso-house-gtgatsbacken",
+   "rating": 8.4,
+   "tags": [
+    "bagel",
+    "bowl",
+    "kaffe"
+   ],
+   "estimate": 40,
+   "address": "Götgatan 15",
+   "pos": {
+    "lat": 59.3181604,
+    "lon": 18.0714362
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Sandwich Corner",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sandwich-corner2",
+   "rating": 8,
+   "tags": [
+    "wrap",
+    "sallad"
+   ],
+   "estimate": 30,
+   "address": "Vartoftagatan 13",
+   "pos": {
+    "lat": 59.3115936,
+    "lon": 18.0730103
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Wasabi Sushi & Poke",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/wasabi-sushi-poke",
+   "rating": null,
+   "tags": [
+    "asiatiskt",
+    "poke",
+    "sushi"
+   ],
+   "estimate": 35,
+   "address": "Götgatan 67",
+   "pos": {
+    "lat": 59.3127684,
+    "lon": 18.0743303
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Restaurang Grinden",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/resturang-grinden",
+   "rating": 8.4,
+   "tags": [
+    "italienskt",
+    "kebab",
+    "mellanöstern"
+   ],
+   "estimate": 40,
+   "address": "Grindsgatan 33",
+   "pos": {
+    "lat": 59.3096618,
+    "lon": 18.0672255
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Il Nostro",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/il-nostro",
+   "rating": null,
+   "tags": [
+    "italienskt",
+    "pizza",
+    "medelhavet"
+   ],
+   "estimate": 35,
+   "address": "Tegelviksgatan 67",
+   "pos": {
+    "lat": 59.3098992,
+    "lon": 18.0979514
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Vurma Hornstull",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vurma-hornstull",
+   "rating": 9,
+   "tags": [
+    "bowl",
+    "frukost",
+    "café"
+   ],
+   "estimate": 40,
+   "address": "Bergsunds strand 31",
+   "pos": {
+    "lat": 59.31558302,
+    "lon": 18.02969366
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Gordo Foodtruck Rågsved",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gordo-foodtruck-rgsved",
+   "rating": 8.8,
+   "tags": [
+    "kyckling",
+    "falafel",
+    "bowl"
+   ],
+   "estimate": 45,
+   "address": "Rågsvedsvägen 2",
+   "pos": {
+    "lat": 59.25675102425484,
+    "lon": 18.027719693511187
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Liljeholmens Grill",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/liljeholmens-grill",
+   "rating": 7.4,
+   "tags": [
+    "grill"
+   ],
+   "estimate": 30,
+   "address": "Liljeholmstorget 7b",
+   "pos": {
+    "lat": 59.310003,
+    "lon": 18.021965
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Al Porto Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/al-porto-pizzeria",
+   "rating": 8.2,
+   "tags": [
+    "grill",
+    "kebab",
+    "pasta"
+   ],
+   "estimate": 40,
+   "address": "Lugnets Allé 78",
+   "pos": {
+    "lat": 59.3059643,
+    "lon": 18.1077758
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Parma Kök & Bar",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/parma-kk-bar",
+   "rating": 8.6,
+   "tags": [
+    "german",
+    "pasta",
+    "italienskt"
+   ],
+   "estimate": 50,
+   "address": "Fruängsgången 12",
+   "pos": {
+    "lat": 59.2858046,
+    "lon": 17.963332
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Ramblas Hornstull",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/ramblas-hornstull",
+   "rating": 7,
+   "tags": [
+    "skaldjur",
+    "spanska",
+    "tapas"
+   ],
+   "estimate": 30,
+   "address": "Långholmsgatan 3",
+   "pos": {
+    "lat": 59.3182441,
+    "lon": 18.0326306
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Lemon & Chili",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lemon-chili-sthlm",
+   "rating": 8.2,
+   "tags": [
+    "thai",
+    "asiatiskt",
+    "nudlar"
+   ],
+   "estimate": 35,
+   "address": "Långholmsgatan 9B",
+   "pos": {
+    "lat": 59.3173372,
+    "lon": 18.0331388
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Subway Älvsjö",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/subway-lvsj",
+   "rating": 7.8,
+   "tags": [
+    "sallad",
+    "kyckling",
+    "vegetarisk"
+   ],
+   "estimate": 35,
+   "address": "Älvsjö Torg 13B",
+   "pos": {
+    "lat": 59.278657,
+    "lon": 18.009511
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Backstreet Persian Food",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/persian-food-gullmarsplan",
+   "rating": 6.2,
+   "tags": [
+    "mellanöstern",
+    "glass",
+    "snacks"
+   ],
+   "estimate": 30,
+   "pos": {
+    "lat": 59.294796,
+    "lon": 18.07375
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Liljeholmens Hamburgare",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/liljeholmens-hamburgare",
+   "rating": 8.6,
+   "tags": [],
+   "estimate": 35,
+   "address": "Liljeholmstorget 7b",
+   "pos": {
+    "lat": 59.3097457,
+    "lon": 18.0218455
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Stigbergets Fot",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stigbergets-fot",
+   "rating": 8,
+   "tags": [
+    "kyckling",
+    "hamburgare",
+    "mexikansk"
+   ],
+   "estimate": 40,
+   "address": "Götgatan 5",
+   "pos": {
+    "lat": 59.3191149,
+    "lon": 18.0710422
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Chez Meza",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/chez-meza-org-2",
+   "rating": null,
+   "tags": [
+    "medelhavet",
+    "mellanöstern"
+   ],
+   "estimate": 35,
+   "address": "Gustav III:s Boulevard 16",
+   "pos": {
+    "lat": 59.3690469,
+    "lon": 18.016753
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Rumi Meze",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/rumi-meze",
+   "rating": null,
+   "tags": [
+    "sallad",
+    "pasta"
+   ],
+   "estimate": 40,
+   "address": "Grycksbovägen 111",
+   "pos": {
+    "lat": 59.2686769,
+    "lon": 18.0551304
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Folkets Kebab Hornsgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/folkets-kebab-hornsgatan-sthlm",
+   "rating": 6.2,
+   "tags": [
+    "kebab",
+    "falafel",
+    "vegetarisk"
+   ],
+   "estimate": 35,
+   "address": "Hornsgatan 92",
+   "pos": {
+    "lat": 59.3178397,
+    "lon": 18.0527514
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Cafe Tärnan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-trnan",
+   "rating": 8.4,
+   "tags": [
+    "kaffe",
+    "sallad",
+    "soppa"
+   ],
+   "estimate": 40,
+   "address": "Hägerstensvägen 130",
+   "pos": {
+    "lat": 59.3057254,
+    "lon": 18.0008671
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "La Favorita",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/la-favorita-hsten",
+   "rating": 8.8,
+   "tags": [
+    "grill",
+    "kebab",
+    "pasta"
+   ],
+   "estimate": 45,
+   "address": "Bäckvägen 104",
+   "pos": {
+    "lat": 59.3017224,
+    "lon": 17.9884648
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Angelos Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/angelos-pizzeria",
+   "rating": 8.4,
+   "tags": [
+    "glass",
+    "kebab",
+    "pasta"
+   ],
+   "estimate": 35,
+   "address": "Rosenlundsgatan 18",
+   "pos": {
+    "lat": 59.31706,
+    "lon": 18.05572
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Cafe El Cerro",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-el-cerro",
+   "rating": null,
+   "tags": [
+    "europeiskt",
+    "International"
+   ],
+   "estimate": 40,
+   "address": "Harpsundsvägen 139, 124 58 Bandhagen, Sweden",
+   "pos": {
+    "lat": 59.2605974,
+    "lon": 18.0447838
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Smäsh Burger Medis",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/smsh-burger-medis",
+   "rating": 8,
+   "tags": [
+    "burger",
+    "sallad"
+   ],
+   "estimate": 35,
+   "address": "Götgatan 47B",
+   "pos": {
+    "lat": 59.3148792,
+    "lon": 18.0733625
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Di Forno",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/di-forno-1",
+   "rating": null,
+   "tags": [
+    "italienskt",
+    "pizza",
+    "medelhavet"
+   ],
+   "estimate": 35,
+   "address": "Bondegatan 112",
+   "pos": {
+    "lat": 59.3124256,
+    "lon": 18.0988736
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hökis Grill & Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hokis-grill-kebab-2",
+   "rating": null,
+   "tags": [
+    "falafel",
+    "grill",
+    "kebab"
+   ],
+   "estimate": 40,
+   "address": "Lingvägen 148",
+   "pos": {
+    "lat": 59.2578693,
+    "lon": 18.082702
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hornsgrillen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornsgrillen-hornsgatan",
+   "rating": null,
+   "tags": [
+    "pizza",
+    "kebab"
+   ],
+   "estimate": 35,
+   "address": "Hornsgatan 148",
+   "pos": {
+    "lat": 59.3160822,
+    "lon": 18.0388414
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Muskot",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/muskot",
+   "rating": 8,
+   "tags": [
+    "kyckling",
+    "indiskt"
+   ],
+   "estimate": 35,
+   "address": "Hornsgatan 92",
+   "pos": {
+    "lat": 59.3178397,
+    "lon": 18.0527514
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzabagaren Telefonplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzabagaren-telefonplan",
+   "rating": 7.6,
+   "tags": [
+    "pizza",
+    "kebab",
+    "vegetarisk"
+   ],
+   "estimate": 40,
+   "address": "Tellusborgsvägen 75A, Hägersten, Sweden",
+   "pos": {
+    "lat": 59.2980773,
+    "lon": 18.0025031
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Corella Persisk",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/corella-persisk",
+   "rating": 7,
+   "tags": [
+    "mellanöstern"
+   ],
+   "estimate": 45,
+   "pos": {
+    "lat": 59.3110509,
+    "lon": 18.1171663
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Cafe Hökis",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-hokis-1",
+   "rating": 8.6,
+   "tags": [
+    "café",
+    "europeiskt",
+    "sallad"
+   ],
+   "estimate": 45,
+   "address": "Hökarängsplan 3",
+   "pos": {
+    "lat": 59.2563855,
+    "lon": 18.081478
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Oliodeli Pizzeria & Grill",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/oliodeli-pizzeria-grill",
+   "rating": 6,
+   "tags": [
+    "kebab",
+    "pasta",
+    "pizza"
+   ],
+   "estimate": 40,
+   "address": "Henriksdalsallén 28",
+   "pos": {
+    "lat": 59.3100905,
+    "lon": 18.1040823
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Del Mare Restaurang & Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/del-mare-restaurang-pizzeria",
+   "rating": 7.6,
+   "tags": [
+    "italienskt",
+    "kebab",
+    "pasta"
+   ],
+   "estimate": 35,
+   "address": "Nybohovsbacken 54",
+   "pos": {
+    "lat": 59.3091092,
+    "lon": 18.0155093
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Spader Dam",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-spader-dam",
+   "rating": 8.8,
+   "tags": [
+    "pizza"
+   ],
+   "estimate": 45,
+   "address": "Jenny Linds gata 2-4",
+   "pos": {
+    "lat": 59.2883611,
+    "lon": 17.9686438
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Kenzo Sushi & Wok",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/osaka-sushi-wok",
+   "rating": 5,
+   "tags": [
+    "asiatiskt",
+    "bowl",
+    "fisk"
+   ],
+   "estimate": 55,
+   "address": "Lomvägen 25",
+   "pos": {
+    "lat": 59.4308146,
+    "lon": 17.9992238
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Baburchi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/baburchi",
+   "rating": 8.2,
+   "tags": [
+    "curry",
+    "indiskt",
+    "ris"
+   ],
+   "estimate": 40,
+   "address": "Gubbängstorget 117, gubbängen",
+   "pos": {
+    "lat": 59.262481,
+    "lon": 18.084005
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Stora T Kolgrill Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stora-t-kolgrill",
+   "rating": 8.4,
+   "tags": [
+    "kebab",
+    "mellanöstern",
+    "fried chicken"
+   ],
+   "estimate": 35,
+   "address": "Långholmsgatan 32",
+   "pos": {
+    "lat": 59.31602209,
+    "lon": 18.03328514
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bodino Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bodino-pizzeria",
+   "rating": 7.6,
+   "tags": [
+    "pizza",
+    "sallad"
+   ],
+   "estimate": 40,
+   "address": "Lugnets Allé 65",
+   "pos": {
+    "lat": 59.3053038,
+    "lon": 18.1065246
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Vive La Vie",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-vive-la-vie-happy-kebab",
+   "rating": null,
+   "tags": [
+    "pizza",
+    "pasta",
+    "italienskt"
+   ],
+   "estimate": 35,
+   "address": "Hägerstensvägen 131 A",
+   "pos": {
+    "lat": 59.3054668,
+    "lon": 18.0019768
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Finntorp",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-finntorp",
+   "rating": 8,
+   "tags": [
+    "pizza",
+    "kebab"
+   ],
+   "estimate": 55,
+   "address": "Helgesons väg 1",
+   "pos": {
+    "lat": 59.3084924,
+    "lon": 18.1424338
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Di Metro",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-di-metro",
+   "rating": 7.8,
+   "tags": [
+    "pizza",
+    "kebab",
+    "falafel"
+   ],
+   "estimate": 35,
+   "address": "Liljeholmstorget 14",
+   "pos": {
+    "lat": 59.31015641,
+    "lon": 18.02211474
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Forno Söder",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/forno-soder-1",
+   "rating": null,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "pasta"
+   ],
+   "estimate": 40,
+   "address": "Åsögatan 90, 118 29, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3121161,
+    "lon": 18.0691112
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hökarängens Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hkarngens-pizzeria",
+   "rating": 7.8,
+   "tags": [
+    "pizza",
+    "kebab",
+    "sallad"
+   ],
+   "estimate": 45,
+   "address": "Hauptvägen 90",
+   "pos": {
+    "lat": 59.2569757,
+    "lon": 18.0764646
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Stuvsta Pizzeria & Thai Wok",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stuvsta-pizzeria-thai-wok",
+   "rating": 7,
+   "tags": [
+    "kebab",
+    "pizza",
+    "thai"
+   ],
+   "estimate": 50,
+   "address": "Stationsvägen 27, 141 40",
+   "pos": {
+    "lat": 59.250284,
+    "lon": 17.9981388
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Fast & Tasty",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/fast-tasty-sthlm",
+   "rating": 8,
+   "tags": [
+    "pizza",
+    "vegetarisk",
+    "vegan"
+   ],
+   "estimate": 45,
+   "address": "Harpsundsvägen 1",
+   "pos": {
+    "lat": 59.2648221,
+    "lon": 18.0479523
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Maxi Grillen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/maxigrillen-gotgatan",
+   "rating": 8.4,
+   "tags": [
+    "grill",
+    "burger"
+   ],
+   "estimate": 35,
+   "address": "Götgatan 47B",
+   "pos": {
+    "lat": 59.3148792,
+    "lon": 18.0733625
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hornstull Burgers & Grill",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornstull-burgers-grill",
+   "rating": 8.4,
+   "tags": [
+    "hamburgare",
+    "korv",
+    "glass"
+   ],
+   "estimate": 35,
+   "address": "Långholmsgatan 21",
+   "pos": {
+    "lat": 59.316338,
+    "lon": 18.033943
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hornsgatans Pizzeria & Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornsgatans-pizzeria-kebab-4",
+   "rating": 7,
+   "tags": [
+    "kebab",
+    "pizza",
+    "grill"
+   ],
+   "estimate": 35,
+   "address": "HORNSGATAN 62, 118 21",
+   "pos": {
+    "lat": 59.3187949,
+    "lon": 18.060887
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Högdalens Pizzeria & Thai Wok",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hgdalens-pizzeria-thai-wok",
+   "rating": 5.6,
+   "tags": [
+    "hamburgare",
+    "italienskt",
+    "kebab"
+   ],
+   "estimate": 50,
+   "address": "Stallarholmsvägen 24",
+   "pos": {
+    "lat": 59.2614955,
+    "lon": 18.057741
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Allé Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/all-pizzeria",
+   "rating": 8,
+   "tags": [
+    "hamburgare",
+    "kebab",
+    "pizza"
+   ],
+   "estimate": 40,
+   "address": "Lugnets Allé 20",
+   "pos": {
+    "lat": 59.30181371,
+    "lon": 18.10275361
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Sorrento",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-sorrento-sthlm",
+   "rating": 8.2,
+   "tags": [
+    "pizza",
+    "europeiskt",
+    "vegan"
+   ],
+   "estimate": 45,
+   "address": "Störtloppsvägen 26",
+   "pos": {
+    "lat": 59.2933464,
+    "lon": 17.9675476
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hägersten Pizzeria",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hgersten-pizzeria",
+   "rating": 7.6,
+   "tags": [
+    "pizza",
+    "vegetarisk",
+    "vegan"
+   ],
+   "estimate": 45,
+   "address": "Stövargatan 52",
+   "pos": {
+    "lat": 59.2553038,
+    "lon": 18.0315776
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Göta Bistro - Stockholm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gota-bistro-stockholm",
+   "rating": null,
+   "tags": [
+    "pizza",
+    "sallad",
+    "europeiskt"
+   ],
+   "estimate": 30,
+   "address": "Götgatan 58",
+   "pos": {
+    "lat": 59.31379,
+    "lon": 18.0732564
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "MAX Stockholm - Hammarby",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-hamburgare-hammarby",
+   "rating": 8.2,
+   "tags": [
+    "burger",
+    "efterrätt",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "Lugnets Allé 22",
+   "pos": {
+    "lat": 59.30212382,
+    "lon": 18.10332298
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Götgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-gotgatan",
+   "rating": 7.4,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 30,
+   "address": "Götgatan 91",
+   "pos": {
+    "lat": 59.309073,
+    "lon": 18.076607
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Lilla Mae Thai Ringvägen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lilla-mae-thai-ringvgen",
+   "rating": 7.4,
+   "tags": [
+    "thai",
+    "wok",
+    "nudlar"
+   ],
+   "estimate": 35,
+   "address": "Ringvägen 117, Stockholm, Sweden",
+   "pos": {
+    "lat": 59.3078776,
+    "lon": 18.0754022
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Thai House Wok Sockenplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-sockenplan",
+   "rating": 8.4,
+   "tags": [
+    "asiatiskt",
+    "curry",
+    "thai"
+   ],
+   "estimate": 30,
+   "address": "Enskedevägen 85",
+   "pos": {
+    "lat": 59.2835445,
+    "lon": 18.0729897
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Burger King Medborgarplatsen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/burger-king-medborgarplatsen",
+   "rating": 7.8,
+   "tags": [
+    "burger",
+    "hamburgare"
+   ],
+   "estimate": 45,
+   "address": "Medborgarplatsen 9",
+   "pos": {
+    "lat": 59.3150634,
+    "lon": 18.0708378
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bandhagens 08- Grill & Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bandhagens-grill-kebab",
+   "rating": 9.8,
+   "tags": [
+    "burger",
+    "falafel",
+    "kebab"
+   ],
+   "estimate": 50,
+   "address": "Bandhagsplan 7",
+   "pos": {
+    "lat": 59.2698558,
+    "lon": 18.0496472
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Shanti Classic",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/shanti-classic",
+   "rating": 8.6,
+   "tags": [
+    "indiskt",
+    "vegan",
+    "vegetarisk"
+   ],
+   "estimate": 40,
+   "address": "Katarina Bangata 58",
+   "pos": {
+    "lat": 59.31037588,
+    "lon": 18.08371067
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Västberga",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-vstberga",
+   "rating": 7.8,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 30,
+   "address": "Kontrollvägen 17",
+   "pos": {
+    "lat": 59.293113,
+    "lon": 18.001191
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "DIN-DIN Club Folkungagatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-din-club-folkungagatan",
+   "rating": 8.8,
+   "tags": [
+    "asiatiskt",
+    "bowl",
+    "japanskt"
+   ],
+   "estimate": 40,
+   "address": "Folkungagatan 52",
+   "pos": {
+    "lat": 59.3141949,
+    "lon": 18.0742857
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Thai House Wok - Folkungagatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-folkungagatan",
+   "rating": 8.4,
+   "tags": [
+    "asiatiskt",
+    "glass",
+    "nudlar"
+   ],
+   "estimate": 40,
+   "address": "Folkungagatan 110",
+   "pos": {
+    "lat": 59.31538592,
+    "lon": 18.08424175
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Folkungagatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-folkkungagatan",
+   "rating": 7,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "Folkkungagatan 50",
+   "pos": {
+    "lat": 59.31414396,
+    "lon": 18.07414055
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Liljeholmen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-liljeholmen",
+   "rating": 7.6,
+   "tags": [
+    "burger",
+    "plockmat",
+    "grill"
+   ],
+   "estimate": 35,
+   "address": "Liljeholmstorget 5",
+   "pos": {
+    "lat": 59.30968044,
+    "lon": 18.02253753
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "MAX Stockholm - Rågsved",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-stockholm-rgsved",
+   "rating": 8,
+   "tags": [
+    "burger",
+    "efterrätt",
+    "hamburgare"
+   ],
+   "estimate": 40,
+   "address": "Rågsvedsvägen 104",
+   "pos": {
+    "lat": 59.257302,
+    "lon": 18.016071
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Lulu Poké & Sushi Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lulu-pok-sushi-sdermalm",
+   "rating": 8,
+   "tags": [
+    "sushi",
+    "bowl",
+    "ris"
+   ],
+   "estimate": 45,
+   "address": "Bondegatan 97B",
+   "pos": {
+    "lat": 59.31271203,
+    "lon": 18.09925174
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Sushi Yama Stockholm - Liljeholmstorget",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-yama-sl",
+   "rating": 8,
+   "tags": [
+    "asiatiskt",
+    "bowl",
+    "japanskt"
+   ],
+   "estimate": 55,
+   "address": "Nybohovsbacken 38",
+   "pos": {
+    "lat": 59.309612,
+    "lon": 18.022625
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Happy Thai Food & Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/happy-thai-food-sushi",
+   "rating": 8.4,
+   "tags": [
+    "asiatiskt",
+    "japanskt",
+    "nudlar"
+   ],
+   "estimate": 35,
+   "address": "Bäckvägen 141A",
+   "pos": {
+    "lat": 59.301297,
+    "lon": 17.986499
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Brödernas Hammarby Sjöstad",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brdernas-hammarby-sjstad",
+   "rating": 6.8,
+   "tags": [
+    "bistro",
+    "hamburgare",
+    "glass"
+   ],
+   "estimate": 40,
+   "address": "Hammarby Sjöstad Allé 101",
+   "pos": {
+    "lat": 59.3040949,
+    "lon": 18.0976008
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Taco Bar Folkungagatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-folkunggatan",
+   "rating": 9,
+   "tags": [
+    "burger",
+    "burrito",
+    "mexikansk"
+   ],
+   "estimate": 30,
+   "address": "Folkungagatan 104",
+   "pos": {
+    "lat": 59.315356,
+    "lon": 18.082919
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Långbro",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-langbro",
+   "rating": 7.6,
+   "tags": [
+    "kebab",
+    "pizza"
+   ],
+   "estimate": 45,
+   "address": "Svartlövsvägen 79, 125 33",
+   "pos": {
+    "lat": 59.2806683,
+    "lon": 17.9878703
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Babas Fruängen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/babas-frungen",
+   "rating": 7.6,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "glass"
+   ],
+   "estimate": 50,
+   "address": "Fruängstorg 6",
+   "pos": {
+    "lat": 59.285895,
+    "lon": 17.963919
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Indian Garden Heleneborgsgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/indian-garden-heleneborgsgatan",
+   "rating": null,
+   "tags": [
+    "asiatiskt",
+    "curry",
+    "indiskt"
+   ],
+   "estimate": 35,
+   "address": "Heleneborgsgatan 15",
+   "pos": {
+    "lat": 59.3189003,
+    "lon": 18.0360713
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Sofia",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sofia",
+   "rating": 9,
+   "tags": [
+    "amerikansk",
+    "bbq",
+    "burger"
+   ],
+   "estimate": 45,
+   "address": "Folkkungagatan 122",
+   "pos": {
+    "lat": 59.3154061,
+    "lon": 18.0864541
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Mae Thai Mariatorget",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mae-thai-mariatorget-1",
+   "rating": 7.4,
+   "tags": [
+    "asiatiskt",
+    "nudlar",
+    "thai"
+   ],
+   "estimate": 30,
+   "address": "Hornsgatan 31b",
+   "pos": {
+    "lat": 59.3186862,
+    "lon": 18.0624013
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Milano Tallkrogen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-milano-tallkrogens",
+   "rating": 8.6,
+   "tags": [
+    "pizza",
+    "kebab",
+    "grill"
+   ],
+   "estimate": 40,
+   "address": "Tallkrogsvägen 87",
+   "pos": {
+    "lat": 59.2715133,
+    "lon": 18.0854432
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Sköndal",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-skndal",
+   "rating": 7.4,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "Bogårdsvägen 30",
+   "pos": {
+    "lat": 59.2624733,
+    "lon": 18.1002504
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Kebab Kungen Skanstull",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kebab-kungen-skanstull",
+   "rating": 7.2,
+   "tags": [
+    "kebab",
+    "shawarma",
+    "grill"
+   ],
+   "estimate": 30,
+   "address": "Götgatan 84",
+   "pos": {
+    "lat": 59.311226,
+    "lon": 18.074508
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Vår Pizza Älvsjö",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-lvsj",
+   "rating": 8.6,
+   "tags": [
+    "pizza"
+   ],
+   "estimate": 50,
+   "address": "John Skyttes Väg 218",
+   "pos": {
+    "lat": 59.2777817,
+    "lon": 18.0017995
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Taco Bar Sickla",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-sickla",
+   "rating": 8.2,
+   "tags": [
+    "burger",
+    "burrito",
+    "mexikansk"
+   ],
+   "estimate": 45,
+   "address": "Marcusplatsen 1C",
+   "pos": {
+    "lat": 59.305032,
+    "lon": 18.1221919
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Södermalm",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sdermalm",
+   "rating": 8.6,
+   "tags": [
+    "burger",
+    "plockmat",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "St Paulsgatan 2",
+   "pos": {
+    "lat": 59.318619,
+    "lon": 18.069982
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Medborgarplatsen",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-medborgarplatsen",
+   "rating": 8.2,
+   "tags": [
+    "burger",
+    "hamburgare",
+    "milkshake"
+   ],
+   "estimate": 35,
+   "address": "Folkungagatan 54",
+   "pos": {
+    "lat": 59.3142419,
+    "lon": 18.074656
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Vår Pizza Västertorp",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-vstertorp",
+   "rating": 8.2,
+   "tags": [
+    "pizza"
+   ],
+   "estimate": 45,
+   "address": "Störtloppsvägen 12",
+   "pos": {
+    "lat": 59.292488,
+    "lon": 17.968937
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Brödernas Telefonplan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brdernas-telefonplan",
+   "rating": 7.6,
+   "tags": [
+    "bistro",
+    "hamburgare",
+    "glass"
+   ],
+   "estimate": 40,
+   "address": "LM Ericssons väg 26",
+   "pos": {
+    "lat": 59.299035,
+    "lon": 17.995243
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Alvik",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-alvik",
+   "rating": 8.2,
+   "tags": [
+    "amerikansk",
+    "bbq",
+    "burger"
+   ],
+   "estimate": 55,
+   "address": "Gustavslundsvägen 26",
+   "pos": {
+    "lat": 59.3328475,
+    "lon": 17.9822879
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Sjöstaden",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sjstaden",
+   "rating": 8.2,
+   "tags": [
+    "amerikansk",
+    "bbq",
+    "burger"
+   ],
+   "estimate": 45,
+   "address": "Lugnets Allé 75",
+   "pos": {
+    "lat": 59.3061374,
+    "lon": 18.107124
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Bastard Burgers Hötorget",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-htorget",
+   "rating": 7.8,
+   "tags": [
+    "amerikansk",
+    "bbq",
+    "burger"
+   ],
+   "estimate": 45,
+   "address": "Hötorget 2",
+   "pos": {
+    "lat": 59.334754,
+    "lon": 18.063708
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzeria Fratello",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-fratelloo",
+   "rating": 8.4,
+   "tags": [
+    "burger",
+    "falafel",
+    "grill"
+   ],
+   "estimate": 45,
+   "address": "Lingvägen 104",
+   "pos": {
+    "lat": 59.2623643,
+    "lon": 18.08292
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "MAX Stockholm - Sköndal",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-stockholm-skndal",
+   "rating": 8,
+   "tags": [
+    "burger",
+    "efterrätt",
+    "hamburgare"
+   ],
+   "estimate": 40,
+   "address": "Sköndalsvägen 3",
+   "pos": {
+    "lat": 59.260222,
+    "lon": 18.103372
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Älvsjö",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-lvsj",
+   "rating": 7.6,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 35,
+   "address": "Gamla Huddingevägen 500",
+   "pos": {
+    "lat": 59.27255,
+    "lon": 18.012745
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Happy Kebab",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/happy-kebab-sthlm",
+   "rating": null,
+   "tags": [
+    "falafel",
+    "halal",
+    "kebab"
+   ],
+   "estimate": 40,
+   "address": "Hägerstensvägen 131 A,",
+   "pos": {
+    "lat": 59.3054645,
+    "lon": 18.0019685
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "McDonald's Hornsgatan",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-hornsgatan",
+   "rating": 7.4,
+   "tags": [
+    "burger",
+    "fried chicken",
+    "hamburgare"
+   ],
+   "estimate": 40,
+   "address": "Hornsgatan 88",
+   "pos": {
+    "lat": 59.31792,
+    "lon": 18.053803
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Thai House Wok Hammarby Sjöstad",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-hammarby-sjstad",
+   "rating": 7.4,
+   "tags": [
+    "asiatiskt",
+    "curry",
+    "thai"
+   ],
+   "estimate": 35,
+   "address": "Lugnets Allé 67",
+   "pos": {
+    "lat": 59.3054721,
+    "lon": 18.1066173
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Pizzadags",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzadags",
+   "rating": 6.6,
+   "tags": [
+    "pizza",
+    "vegan",
+    "vegetarisk"
+   ],
+   "estimate": 40,
+   "address": "Stövargatan 52",
+   "pos": {
+    "lat": 59.255304,
+    "lon": 18.0315774
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Caffè Nero Alvik",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/caff-nero-alvik",
+   "rating": 7.8,
+   "tags": [
+    "kaffe",
+    "smörgås",
+    "café"
+   ],
+   "estimate": 50,
+   "address": "Gustavslundsvägen 32",
+   "pos": {
+    "lat": 59.3327912,
+    "lon": 17.9816364
+   },
+   "seen": "2026-12-25T15:35:33.065Z"
+  },
+  {
+   "name": "Hamzo Sushi",
+   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hamzo-sushi",
+   "rating": 9.6,
+   "tags": [
+    "asiatiskt",
+    "fisk",
+    "japanskt"
+   ],
+   "estimate": 30,
+   "address": "Årstavägen 65",
+   "pos": {
+    "lat": 59.297286,
+    "lon": 18.0493771
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -171,40 +3155,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Gyrella",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gyrella",
-   "rating": 8,
-   "tags": [
-    "grekisk",
-    "sallad",
-    "falafel"
-   ],
-   "estimate": 30,
-   "address": "Götgatan 93",
-   "pos": {
-    "lat": 59.308689,
-    "lon": 18.075892
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "El Birria Express",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/el-birria-kungens-kurva",
-   "rating": 8.8,
-   "tags": [
-    "mexikansk",
-    "taco",
-    "tortilla"
-   ],
-   "estimate": 30,
-   "address": "Fatburs Brunnsgata 19",
-   "pos": {
-    "lat": 59.3143407,
-    "lon": 18.0684367
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Snack Bar Teatern",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/snack-bar",
    "rating": 8.8,
@@ -222,23 +3172,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Deshi Kök",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/deshi-kk",
-   "rating": 8.8,
-   "tags": [
-    "kyckling",
-    "indiskt",
-    "vegetarisk"
-   ],
-   "estimate": 30,
-   "address": "Gullmarsplan 3",
-   "pos": {
-    "lat": 59.2984952,
-    "lon": 18.0803288
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Mama Teatern",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/mama",
    "rating": 7.8,
@@ -252,39 +3185,6 @@
    "pos": {
     "lat": 59.30834278,
     "lon": 18.07521701
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Din Napolitanska",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-napolitanska-soder",
-   "rating": 8.4,
-   "tags": [
-    "pizza",
-    "italienskt"
-   ],
-   "estimate": 30,
-   "address": "Långholmsgatan 27",
-   "pos": {
-    "lat": 59.3157739,
-    "lon": 18.0342897
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Sushibar Masahiro Västberga",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushibar-masahiro",
-   "rating": 9.2,
-   "tags": [
-    "asiatiskt",
-    "japanskt",
-    "ris"
-   ],
-   "estimate": 45,
-   "address": "Tellusborgsvägen 73a",
-   "pos": {
-    "lat": 59.2982638,
-    "lon": 18.0025893
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -322,88 +3222,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Pino Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pino-pizzeria",
-   "rating": 8.2,
-   "tags": [
-    "kebab",
-    "pasta",
-    "pizza"
-   ],
-   "estimate": 30,
-   "address": "Nioörtsvägen 26",
-   "pos": {
-    "lat": 59.301496,
-    "lon": 18.01614
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Subway Älvsjö",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/subway-lvsj",
-   "rating": 7.8,
-   "tags": [
-    "sallad",
-    "kyckling",
-    "vegetarisk"
-   ],
-   "estimate": 30,
-   "address": "Älvsjö Torg 13B",
-   "pos": {
-    "lat": 59.278657,
-    "lon": 18.009511
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Ölstugan Tullen Hornstull",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lstugan-tullen-hornstull",
-   "rating": 9,
-   "tags": [
-    "schnitzel",
-    "vegetarisk",
-    "europeiskt"
-   ],
-   "estimate": 35,
-   "address": "Hornsgatan 143",
-   "pos": {
-    "lat": 59.3151834,
-    "lon": 18.0350085
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Burger Mansion Högdalen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/burger-mansion-bandhagen",
-   "rating": 8,
-   "tags": [
-    "burger",
-    "amerikansk"
-   ],
-   "estimate": 35,
-   "address": "Harpsundsvägen 18",
-   "pos": {
-    "lat": 59.264999,
-    "lon": 18.04764
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Vår Pizza Aspudden",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-aspudden",
-   "rating": 7.6,
-   "tags": [
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Erik Segersällsväg 1",
-   "pos": {
-    "lat": 59.3058992,
-    "lon": 18.0011785
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Arcadian Burgers",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/arcadian-brgers",
    "rating": 9,
@@ -421,39 +3239,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Maxi Grillen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/maxigrillen-gotgatan",
-   "rating": 8.4,
-   "tags": [
-    "grill",
-    "burger"
-   ],
-   "estimate": 35,
-   "address": "Götgatan 47B",
-   "pos": {
-    "lat": 59.3148792,
-    "lon": 18.0733625
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Jerusalem Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/jerusalem-kebab",
-   "rating": 9,
-   "tags": [
-    "kebab",
-    "mellanöstern",
-    "falafel"
-   ],
-   "estimate": 35,
-   "address": "Götgatan 59",
-   "pos": {
-    "lat": 59.3133347,
-    "lon": 18.0740479
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Niji Sushi Högdalen",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/niji-sushi-hgdalen",
    "rating": 8.4,
@@ -467,23 +3252,6 @@
    "pos": {
     "lat": 59.2638358,
     "lon": 18.0412872
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Taco Bar Folkungagatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-folkunggatan",
-   "rating": 9,
-   "tags": [
-    "burger",
-    "burrito",
-    "mexikansk"
-   ],
-   "estimate": 30,
-   "address": "Folkungagatan 104",
-   "pos": {
-    "lat": 59.315356,
-    "lon": 18.082919
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -517,23 +3285,6 @@
    "pos": {
     "lat": 59.3105662,
     "lon": 18.0594831
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Espresso House Götgatsbacken",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/espresso-house-gtgatsbacken",
-   "rating": 8.4,
-   "tags": [
-    "bagel",
-    "bowl",
-    "kaffe"
-   ],
-   "estimate": 25,
-   "address": "Götgatan 15",
-   "pos": {
-    "lat": 59.3181604,
-    "lon": 18.0714362
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -572,90 +3323,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Tumi Sushi Årsta",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/umami-sushii",
-   "rating": 8.6,
-   "tags": [
-    "sushi",
-    "japanskt",
-    "ris"
-   ],
-   "estimate": 20,
-   "address": "Johanneshovsvägen 155",
-   "pos": {
-    "lat": 59.2924755,
-    "lon": 18.0585431
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Allé Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/all-pizzeria",
-   "rating": 8,
-   "tags": [
-    "hamburgare",
-    "kebab",
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Lugnets Allé 20",
-   "pos": {
-    "lat": 59.30181371,
-    "lon": 18.10275361
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Pizzeria Långbro",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-langbro",
-   "rating": 7.6,
-   "tags": [
-    "kebab",
-    "pizza"
-   ],
-   "estimate": 45,
-   "address": "Svartlövsvägen 79, 125 33",
-   "pos": {
-    "lat": 59.2806683,
-    "lon": 17.9878703
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Sayori Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-sayori-sthlm",
-   "rating": 9,
-   "tags": [
-    "sushi",
-    "asiatiskt",
-    "poke"
-   ],
-   "estimate": 50,
-   "address": "Majrovägen 6B",
-   "pos": {
-    "lat": 59.2617015,
-    "lon": 18.0821007
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Trafiket24",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/trafiket24",
-   "rating": 7.6,
-   "tags": [
-    "grill",
-    "kebab",
-    "pita"
-   ],
-   "estimate": 30,
-   "address": "Gullmarsplan 1",
-   "pos": {
-    "lat": 59.299081,
-    "lon": 18.081435
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Let's Eat Sushi",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/lets-eat-sushi",
    "rating": 6.4,
@@ -669,40 +3336,6 @@
    "pos": {
     "lat": 59.3085002,
     "lon": 18.0276737
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Fern & Fika",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/fern-fika",
-   "rating": 8.8,
-   "tags": [
-    "bageri",
-    "hälsa",
-    "vegan"
-   ],
-   "estimate": 35,
-   "address": "Långholmsgatan 11",
-   "pos": {
-    "lat": 59.3171219,
-    "lon": 18.033224
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Folkets Kebab Hornsgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/folkets-kebab-hornsgatan-sthlm",
-   "rating": 6.2,
-   "tags": [
-    "kebab",
-    "falafel",
-    "vegetarisk"
-   ],
-   "estimate": 30,
-   "address": "Hornsgatan 92",
-   "pos": {
-    "lat": 59.3178397,
-    "lon": 18.0527514
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -735,55 +3368,6 @@
    "pos": {
     "lat": 59.3146517,
     "lon": 18.0527286
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Chez Meza",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/chez-meza-org-2",
-   "rating": null,
-   "tags": [
-    "medelhavet",
-    "mellanöstern"
-   ],
-   "estimate": 40,
-   "address": "Gustav III:s Boulevard 16",
-   "pos": {
-    "lat": 59.3690469,
-    "lon": 18.016753
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Hornstull Burgers & Grill",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornstull-burgers-grill",
-   "rating": 8.4,
-   "tags": [
-    "hamburgare",
-    "korv",
-    "glass"
-   ],
-   "estimate": 30,
-   "address": "Långholmsgatan 21",
-   "pos": {
-    "lat": 59.316338,
-    "lon": 18.033943
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Sandwich Corner",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sandwich-corner2",
-   "rating": 8,
-   "tags": [
-    "wrap",
-    "sallad"
-   ],
-   "estimate": 35,
-   "address": "Vartoftagatan 13",
-   "pos": {
-    "lat": 59.3115936,
-    "lon": 18.0730103
    },
    "seen": "2026-12-24T15:21:46.440Z"
   },
@@ -822,23 +3406,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Hökis Grill & Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hokis-grill-kebab-2",
-   "rating": null,
-   "tags": [
-    "falafel",
-    "grill",
-    "kebab"
-   ],
-   "estimate": 45,
-   "address": "Lingvägen 148",
-   "pos": {
-    "lat": 59.2578693,
-    "lon": 18.082702
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Restaurang Barnvagnsfabriken",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/barnvagnsfabriken",
    "rating": 6.8,
@@ -873,260 +3440,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Fast & Tasty",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/fast-tasty-sthlm",
-   "rating": 8,
-   "tags": [
-    "pizza",
-    "vegetarisk",
-    "vegan"
-   ],
-   "estimate": 40,
-   "address": "Harpsundsvägen 1",
-   "pos": {
-    "lat": 59.2648221,
-    "lon": 18.0479523
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Stora T Kolgrill Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stora-t-kolgrill",
-   "rating": 8.4,
-   "tags": [
-    "kebab",
-    "mellanöstern",
-    "fried chicken"
-   ],
-   "estimate": 35,
-   "address": "Långholmsgatan 32",
-   "pos": {
-    "lat": 59.31602209,
-    "lon": 18.03328514
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Stuvsta Pizzeria & Thai Wok",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stuvsta-pizzeria-thai-wok",
-   "rating": 7,
-   "tags": [
-    "kebab",
-    "pizza",
-    "thai"
-   ],
-   "estimate": 50,
-   "address": "Stationsvägen 27, 141 40",
-   "pos": {
-    "lat": 59.250284,
-    "lon": 17.9981388
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Högdalens Pizzeria & Thai Wok",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hgdalens-pizzeria-thai-wok",
-   "rating": 5.6,
-   "tags": [
-    "hamburgare",
-    "italienskt",
-    "kebab"
-   ],
-   "estimate": 50,
-   "address": "Stallarholmsvägen 24",
-   "pos": {
-    "lat": 59.2614955,
-    "lon": 18.057741
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Hägersten Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hgersten-pizzeria",
-   "rating": 7.4,
-   "tags": [
-    "pizza",
-    "vegetarisk",
-    "vegan"
-   ],
-   "estimate": 40,
-   "address": "Stövargatan 52",
-   "pos": {
-    "lat": 59.2553038,
-    "lon": 18.0315776
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Pizzadags",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzadags",
-   "rating": 6.6,
-   "tags": [
-    "pizza",
-    "vegan",
-    "vegetarisk"
-   ],
-   "estimate": 50,
-   "address": "Stövargatan 52",
-   "pos": {
-    "lat": 59.255304,
-    "lon": 18.0315774
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "McDonald's Västberga",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-vstberga",
-   "rating": 7.8,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 25,
-   "address": "Kontrollvägen 17",
-   "pos": {
-    "lat": 59.293113,
-    "lon": 18.001191
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Sushi Yama Stockholm - Liljeholmstorget",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-yama-sl",
-   "rating": 8,
-   "tags": [
-    "asiatiskt",
-    "bowl",
-    "japanskt"
-   ],
-   "estimate": 55,
-   "address": "Nybohovsbacken 38",
-   "pos": {
-    "lat": 59.309612,
-    "lon": 18.022625
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "McDonald's Folkungagatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-folkkungagatan",
-   "rating": 7,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 25,
-   "address": "Folkkungagatan 50",
-   "pos": {
-    "lat": 59.31414396,
-    "lon": 18.07414055
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Burger King Medborgarplatsen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/burger-king-medborgarplatsen",
-   "rating": 7.8,
-   "tags": [
-    "burger",
-    "hamburgare"
-   ],
-   "estimate": 35,
-   "address": "Medborgarplatsen 9",
-   "pos": {
-    "lat": 59.3150634,
-    "lon": 18.0708378
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "MAX Stockholm - Rågsved",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-stockholm-rgsved",
-   "rating": 7.8,
-   "tags": [
-    "burger",
-    "efterrätt",
-    "hamburgare"
-   ],
-   "estimate": 35,
-   "address": "Rågsvedsvägen 104",
-   "pos": {
-    "lat": 59.257302,
-    "lon": 18.016071
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "McDonald's Älvsjö",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-lvsj",
-   "rating": 7.6,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 30,
-   "address": "Gamla Huddingevägen 500",
-   "pos": {
-    "lat": 59.27255,
-    "lon": 18.012745
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "McDonald's Sköndal",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-skndal",
-   "rating": 7.4,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 30,
-   "address": "Bogårdsvägen 30",
-   "pos": {
-    "lat": 59.2624733,
-    "lon": 18.1002504
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "MAX Stockholm - Sköndal",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-stockholm-skndal",
-   "rating": 7.8,
-   "tags": [
-    "burger",
-    "efterrätt",
-    "hamburgare"
-   ],
-   "estimate": 30,
-   "address": "Sköndalsvägen 3",
-   "pos": {
-    "lat": 59.260222,
-    "lon": 18.103372
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
-   "name": "Kebab Kungen Skanstull",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kebab-kungen-skanstull",
-   "rating": 7.2,
-   "tags": [
-    "kebab",
-    "shawarma",
-    "grill"
-   ],
-   "estimate": 35,
-   "address": "Götgatan 84",
-   "pos": {
-    "lat": 59.311226,
-    "lon": 18.074508
-   },
-   "seen": "2026-12-24T15:21:46.440Z"
-  },
-  {
    "name": "Donna Bella",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/donna-bella",
    "rating": 5.8,
@@ -1144,23 +3457,6 @@
    "seen": "2026-12-24T15:21:46.440Z"
   },
   {
-   "name": "Deli Italia Årsta",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/deli-italia-arsta",
-   "rating": 8.8,
-   "tags": [
-    "burger",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 25,
-   "address": "Johanneshovsvägen 141",
-   "pos": {
-    "lat": 59.2928432,
-    "lon": 18.059138
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Sushibar Satzuma",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushibar-satzuma",
    "rating": 8.8,
@@ -1174,23 +3470,6 @@
    "pos": {
     "lat": 59.2960491,
     "lon": 18.053023
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Gullmarsplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-gullmarsplan",
-   "rating": 8.6,
-   "tags": [
-    "amerikansk",
-    "bbq",
-    "burger"
-   ],
-   "estimate": 40,
-   "address": "Gullmarsvägen 2",
-   "pos": {
-    "lat": 59.2988179,
-    "lon": 18.0785753
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1245,23 +3524,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Bengal Bites",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bengal-bites",
-   "rating": 9.4,
-   "tags": [
-    "indiskt",
-    "ris",
-    "curry"
-   ],
-   "estimate": 25,
-   "address": "Sköntorpsvägen 80",
-   "pos": {
-    "lat": 59.3000532,
-    "lon": 18.0570539
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "SubCulture Årsta",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/subculture-rsta",
    "rating": 9.2,
@@ -1292,40 +3554,6 @@
    "pos": {
     "lat": 59.30802825,
     "lon": 18.07684898
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Krubb Telefonplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/krubb-telefonplan",
-   "rating": 8.8,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "milkshake"
-   ],
-   "estimate": 40,
-   "address": "Telefonvägen 22",
-   "pos": {
-    "lat": 59.2983787,
-    "lon": 17.9948019
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Ask Döner",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/ask-dner",
-   "rating": 8.8,
-   "tags": [
-    "kebab",
-    "döner",
-    "pizza"
-   ],
-   "estimate": 30,
-   "address": "Johanneshovsvägen 92",
-   "pos": {
-    "lat": 59.2935859,
-    "lon": 18.0594443
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1381,23 +3609,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Restaurang Kransen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-kransen",
-   "rating": 9,
-   "tags": [
-    "europeiskt",
-    "italienskt",
-    "medelhavet"
-   ],
-   "estimate": 40,
-   "address": "Tegelbruksvägen 4",
-   "pos": {
-    "lat": 59.302348,
-    "lon": 18.0148918
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Enskede Thai & Sushi",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/enskede-thai-sushi",
    "rating": 9,
@@ -1415,23 +3626,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Taco Bar Hammarby Kaj",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-hammaryby-kaj",
-   "rating": 8,
-   "tags": [
-    "burrito",
-    "mexikansk",
-    "taco"
-   ],
-   "estimate": 30,
-   "address": "Hammarby kaj 8A",
-   "pos": {
-    "lat": 59.303173,
-    "lon": 18.082313
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Galinas Pizza Teatern",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/galinas-pizza",
    "rating": 8.8,
@@ -1445,40 +3639,6 @@
    "pos": {
     "lat": 59.308178,
     "lon": 18.074998
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pepe Nero Årstadal",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pepe-nero-rstadal",
-   "rating": 8.2,
-   "tags": [
-    "fisk",
-    "italienskt",
-    "pasta"
-   ],
-   "estimate": 30,
-   "address": "Sjöviksvägen 70",
-   "pos": {
-    "lat": 59.30605255,
-    "lon": 18.03262607
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Tezukuri Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tezukuri-sushi",
-   "rating": 8.2,
-   "tags": [
-    "asiatiskt",
-    "bento",
-    "japanskt"
-   ],
-   "estimate": 35,
-   "address": "Hammarby kaj 38",
-   "pos": {
-    "lat": 59.305496,
-    "lon": 18.09152
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1517,23 +3677,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Märtas Krog & Pizza",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mrtas-krog-pizza-sthlm",
-   "rating": 8.2,
-   "tags": [
-    "kyckling",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 25,
-   "address": "Malgomajvägen 10-12",
-   "pos": {
-    "lat": 59.2993147,
-    "lon": 18.0337905
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Spisa Pizza Hammarby Sjöstad",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/spisa-pizza-hammarby-sjstad",
    "rating": 8,
@@ -1547,40 +3690,6 @@
    "pos": {
     "lat": 59.3032636,
     "lon": 18.091206
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "DIN-DIN Club Liljeholmen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-din-club-liljeholmen",
-   "rating": 8.4,
-   "tags": [
-    "sushi",
-    "bowl",
-    "vegetarisk"
-   ],
-   "estimate": 35,
-   "address": "Sjövikstorget 8",
-   "pos": {
-    "lat": 59.3081168,
-    "lon": 18.02917
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bamses Pizzeria Grill & Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bamses-pizzeria-grill-kebab",
-   "rating": 8,
-   "tags": [
-    "falafel",
-    "glass",
-    "kebab"
-   ],
-   "estimate": 30,
-   "address": "Grafikvägen 1",
-   "pos": {
-    "lat": 59.2976273,
-    "lon": 18.0795724
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1636,23 +3745,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Naree Thai",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/naree-thai",
-   "rating": 9,
-   "tags": [
-    "asiatiskt",
-    "ris",
-    "thai"
-   ],
-   "estimate": 40,
-   "address": "Tegelbruksvägen 18",
-   "pos": {
-    "lat": 59.3032673,
-    "lon": 18.0124229
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Smash N Grab Burgers Årstadal",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/smash-n-grab-burgers-rstadal",
    "rating": 7.8,
@@ -1665,23 +3757,6 @@
    "pos": {
     "lat": 59.3061726,
     "lon": 18.0301769
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Tbilisis Hörna",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tbilisis-hrna",
-   "rating": 8.2,
-   "tags": [
-    "grill",
-    "sallad",
-    "gryta"
-   ],
-   "estimate": 30,
-   "address": "Olaus Magnus väg 14",
-   "pos": {
-    "lat": 59.2980607,
-    "lon": 18.088177
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1805,39 +3880,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Pizzeria Söder",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-sder",
-   "rating": 9.2,
-   "tags": [
-    "pizza",
-    "kebab"
-   ],
-   "estimate": 30,
-   "address": "Björngårdsgatan 13",
-   "pos": {
-    "lat": 59.3162534,
-    "lon": 18.0659569
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bella Vita - Stockholm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bella-vita-stockholm",
-   "rating": null,
-   "tags": [
-    "italienskt",
-    "pizza",
-    "medelhavet"
-   ],
-   "estimate": 35,
-   "address": "Hammarby allé 24",
-   "pos": {
-    "lat": 59.3028353,
-    "lon": 18.0894235
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Phuket Island Restaurang",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/phuket-island-restaurang",
    "rating": 8.8,
@@ -1851,23 +3893,6 @@
    "pos": {
     "lat": 59.30359168,
     "lon": 18.09100628
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Zoro Kolgrill Turkisk Resturang",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zoro-kolgrill-turkisk-resturang-stockholm",
-   "rating": 7.6,
-   "tags": [
-    "falafel",
-    "grill",
-    "kebab"
-   ],
-   "estimate": 40,
-   "address": "Hammarby allé 57, Stockholm, Sweden",
-   "pos": {
-    "lat": 59.3033608,
-    "lon": 18.0900544
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -1923,23 +3948,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "PONG Henriksdal",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pong-henriksdal",
-   "rating": 8.8,
-   "tags": [
-    "asiatiskt",
-    "dim sum",
-    "fisk"
-   ],
-   "estimate": 35,
-   "address": "Jan Inghes Torg 42",
-   "pos": {
-    "lat": 59.30966,
-    "lon": 18.10195
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Mahalo Hornsgatan",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/mahalo-hornsgatan",
    "rating": 8.8,
@@ -1957,23 +3965,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Eatnam Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/eatnam-sdermalm",
-   "rating": 7.8,
-   "tags": [
-    "pho",
-    "nudlar",
-    "asiatiskt"
-   ],
-   "estimate": 40,
-   "address": "Sankt Paulsgatan 2",
-   "pos": {
-    "lat": 59.3185974,
-    "lon": 18.0701553
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Mackverket Söder",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/mackverket",
    "rating": 8.2,
@@ -1987,23 +3978,6 @@
    "pos": {
     "lat": 59.30838422,
     "lon": 18.0748069
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "LuLu Poké & Sushi Telefonplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lulu-sushi-pok-bar",
-   "rating": 8.8,
-   "tags": [
-    "asiatiskt",
-    "bowl",
-    "japanskt"
-   ],
-   "estimate": 45,
-   "address": "Tellusborgsvägen 77A",
-   "pos": {
-    "lat": 59.297933,
-    "lon": 18.002241
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2042,88 +4016,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Shanti Soft Corner",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/shanti-soft-corner",
-   "rating": 9,
-   "tags": [
-    "indiskt",
-    "vegetarisk"
-   ],
-   "estimate": 35,
-   "address": "Södermalms Allé 34",
-   "pos": {
-    "lat": 59.31343411,
-    "lon": 18.06833267
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pepe Nero Västberga",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pepe-nero-vstberga",
-   "rating": 9.2,
-   "tags": [
-    "pasta",
-    "pizza",
-    "fisk"
-   ],
-   "estimate": 35,
-   "address": "Tivolivägen 2",
-   "pos": {
-    "lat": 59.295089,
-    "lon": 18.0050633
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Indian Garden Liljeholmen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/indian-garden-1",
-   "rating": 6.6,
-   "tags": [
-    "indiskt"
-   ],
-   "estimate": 35,
-   "address": "Sjövikstorget 10",
-   "pos": {
-    "lat": 59.30795217,
-    "lon": 18.02865028
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Restaurang Hjälmaren",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-hjlmaren",
-   "rating": 9.2,
-   "tags": [
-    "pasta",
-    "grill",
-    "stek"
-   ],
-   "estimate": 20,
-   "address": "Hjälmarsvägen 43",
-   "pos": {
-    "lat": 59.2966776,
-    "lon": 18.0526135
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Veloce Pizza Napoletana",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/veloce-pizza-napoletana-2",
-   "rating": 8.6,
-   "tags": [
-    "italienskt",
-    "medelhavet",
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Kabelverksgatan 23",
-   "pos": {
-    "lat": 59.2820039,
-    "lon": 18.0026482
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Thai i Sockenplan",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-mums-sockenplan",
    "rating": 8.6,
@@ -2137,57 +4029,6 @@
    "pos": {
     "lat": 59.2834313,
     "lon": 18.0712149
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Restaurang Ellora",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-ellora",
-   "rating": 8.6,
-   "tags": [
-    "indiskt",
-    "curry",
-    "asiatiskt"
-   ],
-   "estimate": 45,
-   "address": "Hornsgatan 85",
-   "pos": {
-    "lat": 59.3170759,
-    "lon": 18.0491126
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Babas Högdalen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/babas-hgdalen",
-   "rating": 8,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "glass"
-   ],
-   "estimate": 40,
-   "address": "Högdalsgången 20",
-   "pos": {
-    "lat": 59.263828,
-    "lon": 18.041951
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Falloumi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/falloumis",
-   "rating": 8.4,
-   "tags": [
-    "bowl",
-    "falafel",
-    "vegetarisk"
-   ],
-   "estimate": 40,
-   "address": "Ringvägen 127",
-   "pos": {
-    "lat": 59.3081798,
-    "lon": 18.0778008
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2242,23 +4083,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Korvbyrån Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/korvbyran-sodermalm-1",
-   "rating": null,
-   "tags": [
-    "korv",
-    "wrap",
-    "street food"
-   ],
-   "estimate": 35,
-   "address": "Vartoftagatan 49",
-   "pos": {
-    "lat": 59.3116721,
-    "lon": 18.0737356
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Saisho Sushi Axelsberg",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/saisho-sushi-axelsberg",
    "rating": 8.4,
@@ -2272,74 +4096,6 @@
    "pos": {
     "lat": 59.304346,
     "lon": 17.9748545
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Brödernas Liljeholmskajen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brodernas-by-bankomat",
-   "rating": 7.4,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "glass"
-   ],
-   "estimate": 35,
-   "address": "Sjövikskajen 24",
-   "pos": {
-    "lat": 59.306706,
-    "lon": 18.033406
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bapuji Indisk Restaurang",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bapuji-indisk-restaurang",
-   "rating": 9.6,
-   "tags": [
-    "indiskt",
-    "ris",
-    "curry"
-   ],
-   "estimate": 45,
-   "address": "Älvsjövägen 2",
-   "pos": {
-    "lat": 59.278286,
-    "lon": 18.0064655
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Janka Poke Bowl & Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/janka-poke-bowl-sushi",
-   "rating": 9.2,
-   "tags": [
-    "sushi",
-    "asiatiskt",
-    "ris"
-   ],
-   "estimate": 45,
-   "address": "Bondegatan 71B",
-   "pos": {
-    "lat": 59.3133668,
-    "lon": 18.0941211
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Sushi Natu Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-natu-sdermalm",
-   "rating": 8.6,
-   "tags": [
-    "fisk",
-    "fried rice",
-    "japanskt"
-   ],
-   "estimate": 30,
-   "address": "Rosenlundsgatan 25",
-   "pos": {
-    "lat": 59.3127225,
-    "lon": 18.0578759
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2378,23 +4134,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Mr Bowl Högdalen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mr-bowl-hgdalen",
-   "rating": 8.8,
-   "tags": [
-    "asiatiskt",
-    "bowl",
-    "japanskt"
-   ],
-   "estimate": 40,
-   "address": "Högdalsgången 17",
-   "pos": {
-    "lat": 59.2636501,
-    "lon": 18.0407102
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Naked Fish Sushi Bar Södermalm",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/naked-fish-sushi-bar-sodermalm",
    "rating": null,
@@ -2412,23 +4151,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Presto Grillen Västberga",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/presto-grillen-vastberga",
-   "rating": 9,
-   "tags": [
-    "grill",
-    "kebab",
-    "hamburgare"
-   ],
-   "estimate": 35,
-   "address": "Tivolivägen 2, 126 31 Hägersten",
-   "pos": {
-    "lat": 59.295096,
-    "lon": 18.00506
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Happy India",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/happy-india",
    "rating": 9.6,
@@ -2442,21 +4164,6 @@
    "pos": {
     "lat": 59.317361,
     "lon": 18.061671
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Mr Bun Gullmarsplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mr-bun-gullmarsplan-1",
-   "rating": null,
-   "tags": [
-    "kyckling",
-    "hamburgare"
-   ],
-   "estimate": 30,
-   "pos": {
-    "lat": 59.294796,
-    "lon": 18.07375
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2491,23 +4198,6 @@
    "pos": {
     "lat": 59.2724695,
     "lon": 18.0689028
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Lemon & Chili",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lemon-chili-sthlm",
-   "rating": 8.2,
-   "tags": [
-    "thai",
-    "asiatiskt",
-    "nudlar"
-   ],
-   "estimate": 35,
-   "address": "Långholmsgatan 9B",
-   "pos": {
-    "lat": 59.3173372,
-    "lon": 18.0331388
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2563,23 +4253,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Oliven Due Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/oliven-due-pizzeria",
-   "rating": 8,
-   "tags": [
-    "italienskt",
-    "kebab",
-    "pizza"
-   ],
-   "estimate": 30,
-   "address": "Östgötagatan 95",
-   "pos": {
-    "lat": 59.3069962,
-    "lon": 18.0804316
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Korfu Äkta Kolgrill",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/korfu-kta-kolgrill",
    "rating": 9,
@@ -2593,23 +4266,6 @@
    "pos": {
     "lat": 59.2977342,
     "lon": 17.9826025
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Noshi Sushi Wok",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/noshi-sushi-wok-stlm",
-   "rating": 9,
-   "tags": [
-    "asiatiskt",
-    "ris",
-    "sushi"
-   ],
-   "estimate": 40,
-   "address": "Fyrskeppsvägen 23",
-   "pos": {
-    "lat": 59.2885362,
-    "lon": 18.1025928
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2682,57 +4338,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Tullfritt Söder",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/captain-burger-1",
-   "rating": 7.8,
-   "tags": [
-    "falafel",
-    "hamburgare",
-    "kebab"
-   ],
-   "estimate": 30,
-   "address": "Gullmarsplan 1B, 121 40, Stockholm, SWE",
-   "pos": {
-    "lat": 59.29868403,
-    "lon": 18.079828
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Wasabi Sushi & Poke",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/wasabi-sushi-poke",
-   "rating": null,
-   "tags": [
-    "asiatiskt",
-    "poke",
-    "sushi"
-   ],
-   "estimate": 30,
-   "address": "Götgatan 67",
-   "pos": {
-    "lat": 59.3127684,
-    "lon": 18.0743303
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "DG's Fastfood",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/dg-s-fastfood-8",
-   "rating": 8.8,
-   "tags": [
-    "pizza",
-    "falafel",
-    "sallad"
-   ],
-   "estimate": 40,
-   "address": "Sofielundsvägen 25, 121 30",
-   "pos": {
-    "lat": 59.2895244,
-    "lon": 18.0941596
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "The Fishery Teatern",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/the-fishery",
    "rating": 9.4,
@@ -2745,23 +4350,6 @@
    "pos": {
     "lat": 59.308439,
     "lon": 18.074829
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Fellini",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-fellini",
-   "rating": 8.8,
-   "tags": [
-    "burger",
-    "pasta",
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Midsommarvägen 11",
-   "pos": {
-    "lat": 59.300672,
-    "lon": 18.0120502
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2779,90 +4367,6 @@
    "pos": {
     "lat": 59.3134881,
     "lon": 18.0851003
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Backstreet Persian Food",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/persian-food-gullmarsplan",
-   "rating": 6.2,
-   "tags": [
-    "mellanöstern",
-    "glass",
-    "snacks"
-   ],
-   "estimate": 30,
-   "pos": {
-    "lat": 59.294796,
-    "lon": 18.07375
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Lampans Thai-Food",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lampans-thai-food",
-   "rating": 9.6,
-   "tags": [
-    "asiatiskt",
-    "thai",
-    "wok"
-   ],
-   "estimate": 40,
-   "address": "Tidaholmsplan 21",
-   "pos": {
-    "lat": 59.2941102,
-    "lon": 18.1029572
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Restaurang Grinden",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/resturang-grinden",
-   "rating": 8.4,
-   "tags": [
-    "italienskt",
-    "kebab",
-    "mellanöstern"
-   ],
-   "estimate": 35,
-   "address": "Grindsgatan 33",
-   "pos": {
-    "lat": 59.3096618,
-    "lon": 18.0672255
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Tallkrogen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-tallkrogen",
-   "rating": 8.4,
-   "tags": [
-    "falafel",
-    "italienskt",
-    "kebab"
-   ],
-   "estimate": 40,
-   "address": "Tallkrogsplan 93",
-   "pos": {
-    "lat": 59.2721234,
-    "lon": 18.0837789
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Backstreet Pub & Restaurang",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/backstreet-pub-restaurang",
-   "rating": 7.4,
-   "tags": [
-    "amerikansk",
-    "hamburgare",
-    "italienskt"
-   ],
-   "estimate": 30,
-   "address": "Konstgjutarvägen 42",
-   "pos": {
-    "lat": 59.294796,
-    "lon": 18.0737499
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2896,23 +4400,6 @@
    "pos": {
     "lat": 59.306034,
     "lon": 18.121385
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Gröndal Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/grndal-sushi",
-   "rating": 9.6,
-   "tags": [
-    "sushi",
-    "asiatiskt",
-    "japanskt"
-   ],
-   "estimate": 40,
-   "address": "Gröndalsvägen 23",
-   "pos": {
-    "lat": 59.3158779,
-    "lon": 18.0135424
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -2968,40 +4455,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Melanie Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/melanie-pizzeria",
-   "rating": null,
-   "tags": [
-    "burger",
-    "falafel",
-    "italienskt"
-   ],
-   "estimate": 40,
-   "address": "Henriksdalsringen 123",
-   "pos": {
-    "lat": 59.3113748,
-    "lon": 18.1164687
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Vurma Hornstull",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vurma-hornstull",
-   "rating": 9,
-   "tags": [
-    "bowl",
-    "frukost",
-    "café"
-   ],
-   "estimate": 40,
-   "address": "Bergsunds strand 31",
-   "pos": {
-    "lat": 59.31558302,
-    "lon": 18.02969366
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Tavino Nytorget",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/tavino-nytorget",
    "rating": null,
@@ -3019,74 +4472,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Restaurang Indira",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-indira",
-   "rating": null,
-   "tags": [
-    "indiskt",
-    "kyckling",
-    "ris"
-   ],
-   "estimate": 25,
-   "address": "Bondegatan 3B",
-   "pos": {
-    "lat": 59.312618,
-    "lon": 18.076426
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Mormors Lilla Kök - Stockholm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mormors-lilla-kok-stockholm",
-   "rating": null,
-   "tags": [
-    "amerikansk",
-    "burger",
-    "hamburgare"
-   ],
-   "estimate": 35,
-   "address": "Rosenlundsgatan 23",
-   "pos": {
-    "lat": 59.3129465,
-    "lon": 18.057756
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "99 Sushi & Ramen - Stockholm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/99-sushi-ramen-stockholm",
-   "rating": null,
-   "tags": [
-    "japanskt",
-    "ramen",
-    "sushi"
-   ],
-   "estimate": 35,
-   "address": "Kärrtorpsplan 34",
-   "pos": {
-    "lat": 59.2840963,
-    "lon": 18.1151692
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Thai House Wok Hornsgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-hornsgatan",
-   "rating": 8.6,
-   "tags": [
-    "asiatiskt",
-    "curry",
-    "thai"
-   ],
-   "estimate": 35,
-   "address": "Hornsgatan 67",
-   "pos": {
-    "lat": 59.3176247,
-    "lon": 18.0534692
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Don Fernando Pizzeria",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/don-fernando-pizzeria-2",
    "rating": null,
@@ -3100,40 +4485,6 @@
    "pos": {
     "lat": 59.2673304,
     "lon": 18.0377862
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Zazha Asian Bistro & Bar",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zazha-asian-bistro-bar-1",
-   "rating": 7.4,
-   "tags": [
-    "asiatiskt",
-    "nudlar",
-    "soppa"
-   ],
-   "estimate": 35,
-   "address": "Medborgarplatsen 3, Stockholm, Sweden",
-   "pos": {
-    "lat": 59.3143437,
-    "lon": 18.0710133
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Grillhörnan Fruängen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/grillhrnannn-frungen",
-   "rating": 9.8,
-   "tags": [
-    "burger",
-    "falafel",
-    "grill"
-   ],
-   "estimate": 50,
-   "address": "Fruängsgången 8",
-   "pos": {
-    "lat": 59.2857575,
-    "lon": 17.9652196
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -3168,23 +4519,6 @@
    "pos": {
     "lat": 59.3167818,
     "lon": 18.0338169
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Il Nostro",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/il-nostro",
-   "rating": null,
-   "tags": [
-    "italienskt",
-    "pizza",
-    "medelhavet"
-   ],
-   "estimate": 40,
-   "address": "Tegelviksgatan 67",
-   "pos": {
-    "lat": 59.3098992,
-    "lon": 18.0979514
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -3240,23 +4574,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Tellus Pizza",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tellus-pizza",
-   "rating": 8.2,
-   "tags": [
-    "pizza",
-    "pasta",
-    "kebab"
-   ],
-   "estimate": 35,
-   "address": "Vattenledningsvägen 57",
-   "pos": {
-    "lat": 59.3020096,
-    "lon": 18.0082369
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Västertorpsgrillen",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/vastertorpsgrillen",
    "rating": null,
@@ -3290,40 +4607,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Tellus Thai",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/tellus-thai",
-   "rating": 9,
-   "tags": [
-    "curry",
-    "thai",
-    "wok"
-   ],
-   "estimate": 35,
-   "address": "Vattenledningsvägen 57",
-   "pos": {
-    "lat": 59.3019713,
-    "lon": 18.0081943
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Thai Lucky Take Away",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-lucky-take-away-1",
-   "rating": null,
-   "tags": [
-    "asiatiskt",
-    "thai",
-    "nudlar"
-   ],
-   "estimate": 45,
-   "address": "Örnsbergsvägen 2C",
-   "pos": {
-    "lat": 59.3054518,
-    "lon": 17.9888659
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Cartref Sushi",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/cartref-sushi",
    "rating": 9.2,
@@ -3341,40 +4624,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Zaza Pizza Bar & Kök",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/zaza-pizza-bar-kok",
-   "rating": null,
-   "tags": [
-    "italienskt",
-    "medelhavet",
-    "pizza"
-   ],
-   "estimate": 35,
-   "address": "Bäckaskiftsvägen 7",
-   "pos": {
-    "lat": 59.2750722,
-    "lon": 18.0492067
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "La Favorita",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/la-favorita-hsten",
-   "rating": 8.8,
-   "tags": [
-    "grill",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 40,
-   "address": "Bäckvägen 104",
-   "pos": {
-    "lat": 59.3017224,
-    "lon": 17.9884648
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Restaurang Agapi Grill & Bar",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/grekiska-grill-bar-ringvagen",
    "rating": 8,
@@ -3388,23 +4637,6 @@
    "pos": {
     "lat": 59.310694,
     "lon": 18.059065
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Mums Burgers",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mums-burgers",
-   "rating": 8.8,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "korv"
-   ],
-   "estimate": 45,
-   "address": "Hägerstensvägen 130",
-   "pos": {
-    "lat": 59.3057254,
-    "lon": 18.0008671
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -3460,22 +4692,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Galijen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/galijen",
-   "rating": 5.4,
-   "tags": [
-    "mellanöstern",
-    "kyckling"
-   ],
-   "estimate": 30,
-   "address": "Nioörtsvägen 36",
-   "pos": {
-    "lat": 59.3006666,
-    "lon": 18.0143594
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Snabbt & Gott",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/snabbt-gott-ringvgen",
    "rating": null,
@@ -3493,89 +4709,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Lokanta Kolgrill & Meze",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lokanta-kolgrill-meze",
-   "rating": 8.8,
-   "tags": [
-    "mellanöstern",
-    "bbq"
-   ],
-   "estimate": 40,
-   "address": "Kristallvägen 9",
-   "pos": {
-    "lat": 59.2899719,
-    "lon": 17.9987254
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bread & Buns Stora Essingen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bread-buns-stora-essingen",
-   "rating": 9,
-   "tags": [
-    "frukost",
-    "smörgås",
-    "smoothie"
-   ],
-   "estimate": 45,
-   "address": "Essingetorget 46",
-   "pos": {
-    "lat": 59.3203302,
-    "lon": 17.9876752
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Gordo Foodtruck Rågsved",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gordo-foodtruck-rgsved",
-   "rating": 8.8,
-   "tags": [
-    "kyckling",
-    "falafel",
-    "bowl"
-   ],
-   "estimate": 45,
-   "address": "Rågsvedsvägen 2",
-   "pos": {
-    "lat": 59.25675102425484,
-    "lon": 18.027719693511187
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bodino Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bodino-pizzeria",
-   "rating": 7.6,
-   "tags": [
-    "pizza",
-    "sallad"
-   ],
-   "estimate": 40,
-   "address": "Lugnets Allé 65",
-   "pos": {
-    "lat": 59.3053038,
-    "lon": 18.1065246
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Del Mare Restaurang & Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/del-mare-restaurang-pizzeria",
-   "rating": 7.6,
-   "tags": [
-    "italienskt",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 35,
-   "address": "Nybohovsbacken 54",
-   "pos": {
-    "lat": 59.3091092,
-    "lon": 18.0155093
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "X Hero Sushi",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/x-hero-sushi",
    "rating": null,
@@ -3589,38 +4722,6 @@
    "pos": {
     "lat": 59.2987319,
     "lon": 17.9907655
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Rasa - Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/rasa-sodermalm-1",
-   "rating": null,
-   "tags": [
-    "indiskt",
-    "kyckling"
-   ],
-   "estimate": 25,
-   "pos": {
-    "lat": 59.3084347,
-    "lon": 18.0757716
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Falafelringen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/falafelringen-stockholm",
-   "rating": null,
-   "tags": [
-    "falafel",
-    "kebab",
-    "mellanöstern"
-   ],
-   "estimate": 30,
-   "address": "Ringvägen 141C, Stockholm, Sweden",
-   "pos": {
-    "lat": 59.3086817,
-    "lon": 18.0814027
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -3726,23 +4827,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Cafe Tärnan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-trnan",
-   "rating": 8.4,
-   "tags": [
-    "kaffe",
-    "sallad",
-    "soppa"
-   ],
-   "estimate": 45,
-   "address": "Hägerstensvägen 130",
-   "pos": {
-    "lat": 59.3057254,
-    "lon": 18.0008671
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "IPIN",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/ipin",
    "rating": 8.6,
@@ -3777,23 +4861,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Ramblas Hornstull",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/ramblas-hornstull",
-   "rating": 7,
-   "tags": [
-    "skaldjur",
-    "spanska",
-    "tapas"
-   ],
-   "estimate": 35,
-   "address": "Långholmsgatan 3",
-   "pos": {
-    "lat": 59.3182441,
-    "lon": 18.0326306
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Svenska Sushiköket",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/sveska-sushikket",
    "rating": 8.4,
@@ -3807,36 +4874,6 @@
    "pos": {
     "lat": 59.300231,
     "lon": 18.004193
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Liljeholmens Hamburgare",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/liljeholmens-hamburgare",
-   "rating": 8.6,
-   "tags": [],
-   "estimate": 35,
-   "address": "Liljeholmstorget 7b",
-   "pos": {
-    "lat": 59.3097457,
-    "lon": 18.0218455
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Parma Kök & Bar",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/parma-kk-bar",
-   "rating": 8.6,
-   "tags": [
-    "german",
-    "pasta",
-    "italienskt"
-   ],
-   "estimate": 55,
-   "address": "Fruängsgången 12",
-   "pos": {
-    "lat": 59.2858046,
-    "lon": 17.963332
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -3891,38 +4928,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Cafe Hökis",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-hokis-1",
-   "rating": 8.6,
-   "tags": [
-    "café",
-    "europeiskt",
-    "sallad"
-   ],
-   "estimate": 40,
-   "address": "Hökarängsplan 3",
-   "pos": {
-    "lat": 59.2563855,
-    "lon": 18.081478
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Spader Dam",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-spader-dam",
-   "rating": 8.8,
-   "tags": [
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Jenny Linds gata 2-4",
-   "pos": {
-    "lat": 59.2883611,
-    "lon": 17.9686438
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Stella Pizza Södermalm",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/stella-pizza-sdermalm",
    "rating": 7.6,
@@ -3973,22 +4978,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Hornsgrillen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornsgrillen-hornsgatan",
-   "rating": null,
-   "tags": [
-    "pizza",
-    "kebab"
-   ],
-   "estimate": 35,
-   "address": "Hornsgatan 148",
-   "pos": {
-    "lat": 59.3160822,
-    "lon": 18.0388414
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Premium Burger & Street Food",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/premium-burger-street-food",
    "rating": null,
@@ -4002,23 +4991,6 @@
    "pos": {
     "lat": 59.3087474,
     "lon": 18.0833054
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Forno Söder",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/forno-soder-1",
-   "rating": null,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "pasta"
-   ],
-   "estimate": 30,
-   "address": "Åsögatan 90, 118 29, Stockholm, Sweden",
-   "pos": {
-    "lat": 59.3121161,
-    "lon": 18.0691112
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4057,84 +5029,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Liljeholmens Grill",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/liljeholmens-grill",
-   "rating": 7.4,
-   "tags": [
-    "grill"
-   ],
-   "estimate": 35,
-   "address": "Liljeholmstorget 7b",
-   "pos": {
-    "lat": 59.310003,
-    "lon": 18.021965
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Muskot",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/muskot",
-   "rating": 8,
-   "tags": [
-    "kyckling",
-    "indiskt"
-   ],
-   "estimate": 35,
-   "address": "Hornsgatan 92",
-   "pos": {
-    "lat": 59.3178397,
-    "lon": 18.0527514
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzabagaren Telefonplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzabagaren-telefonplan",
-   "rating": 7.6,
-   "tags": [
-    "pizza",
-    "kebab",
-    "vegetarisk"
-   ],
-   "estimate": 40,
-   "address": "Tellusborgsvägen 75A, Hägersten, Sweden",
-   "pos": {
-    "lat": 59.2980773,
-    "lon": 18.0025031
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Rumi Meze",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/rumi-meze",
-   "rating": null,
-   "tags": [
-    "sallad",
-    "pasta"
-   ],
-   "estimate": 40,
-   "address": "Grycksbovägen 111",
-   "pos": {
-    "lat": 59.2686769,
-    "lon": 18.0551304
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Corella Persisk",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/corella-persisk",
-   "rating": 7,
-   "tags": [
-    "mellanöstern"
-   ],
-   "estimate": 45,
-   "pos": {
-    "lat": 59.3110509,
-    "lon": 18.1171663
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Hagsätra Grill & Pizzabutik",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/hagstra-grill-pizzabutik",
    "rating": null,
@@ -4148,39 +5042,6 @@
    "pos": {
     "lat": 59.2642835,
     "lon": 18.0121096
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Cafe El Cerro",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/cafe-el-cerro",
-   "rating": null,
-   "tags": [
-    "europeiskt",
-    "International"
-   ],
-   "estimate": 45,
-   "address": "Harpsundsvägen 139, 124 58 Bandhagen, Sweden",
-   "pos": {
-    "lat": 59.2605974,
-    "lon": 18.0447838
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Angelos Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/angelos-pizzeria",
-   "rating": 8.6,
-   "tags": [
-    "glass",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 35,
-   "address": "Rosenlundsgatan 18",
-   "pos": {
-    "lat": 59.31706,
-    "lon": 18.05572
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4270,23 +5131,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Oliodeli Pizzeria & Grill",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/oliodeli-pizzeria-grill",
-   "rating": 6,
-   "tags": [
-    "kebab",
-    "pasta",
-    "pizza"
-   ],
-   "estimate": 35,
-   "address": "Henriksdalsallén 28",
-   "pos": {
-    "lat": 59.3100905,
-    "lon": 18.1040823
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Coco Koi",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/coco-koi",
    "rating": 8.6,
@@ -4300,40 +5144,6 @@
    "pos": {
     "lat": 59.2941102,
     "lon": 18.1029572
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Baburchi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/baburchi",
-   "rating": 8.4,
-   "tags": [
-    "curry",
-    "indiskt",
-    "ris"
-   ],
-   "estimate": 45,
-   "address": "Gubbängstorget 117, gubbängen",
-   "pos": {
-    "lat": 59.262481,
-    "lon": 18.084005
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Al Porto Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/al-porto-pizzeria",
-   "rating": 8.2,
-   "tags": [
-    "grill",
-    "kebab",
-    "pasta"
-   ],
-   "estimate": 40,
-   "address": "Lugnets Allé 78",
-   "pos": {
-    "lat": 59.3059643,
-    "lon": 18.1077758
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4372,40 +5182,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Pizzeria Di Metro",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-di-metro",
-   "rating": 7.8,
-   "tags": [
-    "pizza",
-    "kebab",
-    "falafel"
-   ],
-   "estimate": 35,
-   "address": "Liljeholmstorget 14",
-   "pos": {
-    "lat": 59.31015641,
-    "lon": 18.02211474
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Vive La Vie",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-vive-la-vie-happy-kebab",
-   "rating": null,
-   "tags": [
-    "pizza",
-    "pasta",
-    "italienskt"
-   ],
-   "estimate": 35,
-   "address": "Hägerstensvägen 131 A",
-   "pos": {
-    "lat": 59.3054668,
-    "lon": 18.0019768
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Kaferang Nytorget",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/kaferang-nytorget",
    "rating": 8.2,
@@ -4436,40 +5212,6 @@
    "pos": {
     "lat": 59.2857729,
     "lon": 17.9639347
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Sorrento",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-sorrento-sthlm",
-   "rating": 8.2,
-   "tags": [
-    "pizza",
-    "europeiskt",
-    "vegan"
-   ],
-   "estimate": 40,
-   "address": "Störtloppsvägen 26",
-   "pos": {
-    "lat": 59.2933464,
-    "lon": 17.9675476
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Hornsgatans Pizzeria & Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hornsgatans-pizzeria-kebab-4",
-   "rating": 7,
-   "tags": [
-    "kebab",
-    "pizza",
-    "grill"
-   ],
-   "estimate": 35,
-   "address": "HORNSGATAN 62, 118 21",
-   "pos": {
-    "lat": 59.3187949,
-    "lon": 18.060887
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4508,73 +5250,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Hökarängens Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/hkarngens-pizzeria",
-   "rating": 7.8,
-   "tags": [
-    "pizza",
-    "kebab",
-    "sallad"
-   ],
-   "estimate": 45,
-   "address": "Hauptvägen 90",
-   "pos": {
-    "lat": 59.2569757,
-    "lon": 18.0764646
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Finntorp",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-finntorp",
-   "rating": 8,
-   "tags": [
-    "pizza",
-    "kebab"
-   ],
-   "estimate": 65,
-   "address": "Helgesons väg 1",
-   "pos": {
-    "lat": 59.3084924,
-    "lon": 18.1424338
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "MAX Stockholm - Hammarby",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/max-hamburgare-hammarby",
-   "rating": 8.2,
-   "tags": [
-    "burger",
-    "efterrätt",
-    "hamburgare"
-   ],
-   "estimate": 35,
-   "address": "Lugnets Allé 22",
-   "pos": {
-    "lat": 59.30212382,
-    "lon": 18.10332298
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "McDonald's Götgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-gotgatan",
-   "rating": 7.4,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 30,
-   "address": "Götgatan 91",
-   "pos": {
-    "lat": 59.309073,
-    "lon": 18.076607
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Mae Thai Götgatan",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/mae-thai-gtgatan",
    "rating": 8.8,
@@ -4588,23 +5263,6 @@
    "pos": {
     "lat": 59.30951616,
     "lon": 18.07607174
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "DIN-DIN Club Folkungagatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/din-din-club-folkungagatan",
-   "rating": 8.8,
-   "tags": [
-    "asiatiskt",
-    "bowl",
-    "japanskt"
-   ],
-   "estimate": 40,
-   "address": "Folkungagatan 52",
-   "pos": {
-    "lat": 59.3141949,
-    "lon": 18.0742857
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4654,23 +5312,6 @@
    "pos": {
     "lat": 59.310336,
     "lon": 18.023125
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Thai House Wok Sockenplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-sockenplan",
-   "rating": 8.4,
-   "tags": [
-    "asiatiskt",
-    "curry",
-    "thai"
-   ],
-   "estimate": 30,
-   "address": "Enskedevägen 85",
-   "pos": {
-    "lat": 59.2835445,
-    "lon": 18.0729897
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4726,74 +5367,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Lulu Poké & Sushi Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/lulu-pok-sushi-sdermalm",
-   "rating": 8.2,
-   "tags": [
-    "sushi",
-    "bowl",
-    "ris"
-   ],
-   "estimate": 45,
-   "address": "Bondegatan 97B",
-   "pos": {
-    "lat": 59.31271203,
-    "lon": 18.09925174
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bandhagens 08- Grill & Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bandhagens-grill-kebab",
-   "rating": 9.8,
-   "tags": [
-    "burger",
-    "falafel",
-    "kebab"
-   ],
-   "estimate": 45,
-   "address": "Bandhagsplan 7",
-   "pos": {
-    "lat": 59.2698558,
-    "lon": 18.0496472
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Liljeholmen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-liljeholmen",
-   "rating": 7.6,
-   "tags": [
-    "burger",
-    "plockmat",
-    "grill"
-   ],
-   "estimate": 45,
-   "address": "Liljeholmstorget 5",
-   "pos": {
-    "lat": 59.30968044,
-    "lon": 18.02253753
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Le Kebab Hammarby Sjöstad",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/le-kebab-hammarby-sjstad",
-   "rating": 6.6,
-   "tags": [
-    "kebab",
-    "falafel",
-    "mellanöstern"
-   ],
-   "estimate": 45,
-   "address": "Hammarby allé 151, Stockholm, Sweden",
-   "pos": {
-    "lat": 59.3029278,
-    "lon": 18.1010699
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Thai Bambu Rågsved",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-bambu-ragsved",
    "rating": null,
@@ -4807,40 +5380,6 @@
    "pos": {
     "lat": 59.2564141,
     "lon": 18.0280104
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Indian Garden Heleneborgsgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/indian-garden-heleneborgsgatan",
-   "rating": null,
-   "tags": [
-    "asiatiskt",
-    "curry",
-    "indiskt"
-   ],
-   "estimate": 30,
-   "address": "Heleneborgsgatan 15",
-   "pos": {
-    "lat": 59.3189003,
-    "lon": 18.0360713
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Medborgarplatsen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-medborgarplatsen",
-   "rating": 8.2,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "milkshake"
-   ],
-   "estimate": 35,
-   "address": "Folkungagatan 54",
-   "pos": {
-    "lat": 59.3142419,
-    "lon": 18.074656
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4862,23 +5401,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Mae Thai Mariatorget",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mae-thai-mariatorget-1",
-   "rating": 7.4,
-   "tags": [
-    "asiatiskt",
-    "nudlar",
-    "thai"
-   ],
-   "estimate": 35,
-   "address": "Hornsgatan 31b",
-   "pos": {
-    "lat": 59.3186862,
-    "lon": 18.0624013
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Jett'z Burger Enskede",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/jettz-burger-enskede",
    "rating": 8,
@@ -4891,23 +5413,6 @@
    "pos": {
     "lat": 59.283557,
     "lon": 18.070475
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Shanti Classic",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/shanti-classic",
-   "rating": 8.6,
-   "tags": [
-    "indiskt",
-    "vegan",
-    "vegetarisk"
-   ],
-   "estimate": 35,
-   "address": "Katarina Bangata 58",
-   "pos": {
-    "lat": 59.31037588,
-    "lon": 18.08371067
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -4925,23 +5430,6 @@
    "pos": {
     "lat": 59.3095628,
     "lon": 18.0236734
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Happy Thai Food & Sushi",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/happy-thai-food-sushi",
-   "rating": 8.4,
-   "tags": [
-    "asiatiskt",
-    "japanskt",
-    "nudlar"
-   ],
-   "estimate": 35,
-   "address": "Bäckvägen 141A",
-   "pos": {
-    "lat": 59.301297,
-    "lon": 17.986499
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -5031,23 +5519,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Bastard Burgers Sofia",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sofia",
-   "rating": 9,
-   "tags": [
-    "amerikansk",
-    "bbq",
-    "burger"
-   ],
-   "estimate": 30,
-   "address": "Folkkungagatan 122",
-   "pos": {
-    "lat": 59.3154061,
-    "lon": 18.0864541
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Sushi Kawa Fruängen",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-kawa-frungen",
    "rating": 9,
@@ -5065,23 +5536,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Brödernas Hammarby Sjöstad",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brdernas-hammarby-sjstad",
-   "rating": 6.6,
-   "tags": [
-    "bistro",
-    "hamburgare",
-    "glass"
-   ],
-   "estimate": 40,
-   "address": "Hammarby Sjöstad Allé 101",
-   "pos": {
-    "lat": 59.3040949,
-    "lon": 18.0976008
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Joe & The Juice Götgatan",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/joe-the-juice-gtgatan",
    "rating": 8.2,
@@ -5095,23 +5549,6 @@
    "pos": {
     "lat": 59.31894,
     "lon": 18.070989
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Caffè Nero Götgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/caff-nero-gtgatan-deal",
-   "rating": 9.4,
-   "tags": [
-    "frukost",
-    "café",
-    "kaffe"
-   ],
-   "estimate": 35,
-   "address": "Götgatan 31",
-   "pos": {
-    "lat": 59.3166925,
-    "lon": 18.0725495
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -5166,56 +5603,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Smäsh Burger Medis",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/smsh-burger-medis",
-   "rating": 8,
-   "tags": [
-    "burger",
-    "sallad"
-   ],
-   "estimate": 25,
-   "address": "Götgatan 47B",
-   "pos": {
-    "lat": 59.3148792,
-    "lon": 18.0733625
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Thai House Wok - Folkungagatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-folkungagatan",
-   "rating": 8.4,
-   "tags": [
-    "asiatiskt",
-    "glass",
-    "nudlar"
-   ],
-   "estimate": 35,
-   "address": "Folkungagatan 110",
-   "pos": {
-    "lat": 59.31538592,
-    "lon": 18.08424175
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "McDonald's Hornsgatan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mcdonalds-hornsgatan",
-   "rating": 7.4,
-   "tags": [
-    "burger",
-    "fried chicken",
-    "hamburgare"
-   ],
-   "estimate": 40,
-   "address": "Hornsgatan 88",
-   "pos": {
-    "lat": 59.31792,
-    "lon": 18.053803
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Indian Lotus",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/indian-lotus",
    "rating": 8.6,
@@ -5266,55 +5653,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Taco Bar Sickla",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/taco-bar-sickla",
-   "rating": 8.2,
-   "tags": [
-    "burger",
-    "burrito",
-    "mexikansk"
-   ],
-   "estimate": 50,
-   "address": "Marcusplatsen 1C",
-   "pos": {
-    "lat": 59.305032,
-    "lon": 18.1221919
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Vår Pizza Älvsjö",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-lvsj",
-   "rating": 8.6,
-   "tags": [
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "John Skyttes Väg 218",
-   "pos": {
-    "lat": 59.2777817,
-    "lon": 18.0017995
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Södermalm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sdermalm",
-   "rating": 8.6,
-   "tags": [
-    "burger",
-    "plockmat",
-    "hamburgare"
-   ],
-   "estimate": 40,
-   "address": "St Paulsgatan 2",
-   "pos": {
-    "lat": 59.318619,
-    "lon": 18.069982
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Sushi Kawa Sickla",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/sushi-kawa-sickla-sthlm",
    "rating": 8,
@@ -5345,108 +5683,6 @@
    "pos": {
     "lat": 59.2841186,
     "lon": 18.1152447
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Babas Fruängen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/babas-frungen",
-   "rating": 7.6,
-   "tags": [
-    "burger",
-    "hamburgare",
-    "glass"
-   ],
-   "estimate": 45,
-   "address": "Fruängstorg 6",
-   "pos": {
-    "lat": 59.285895,
-    "lon": 17.963919
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Milano Tallkrogen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-milano-tallkrogens",
-   "rating": 8.6,
-   "tags": [
-    "pizza",
-    "kebab",
-    "grill"
-   ],
-   "estimate": 40,
-   "address": "Tallkrogsvägen 87",
-   "pos": {
-    "lat": 59.2715133,
-    "lon": 18.0854432
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Pizzeria Fratello",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizzeria-fratelloo",
-   "rating": 8.6,
-   "tags": [
-    "burger",
-    "falafel",
-    "grill"
-   ],
-   "estimate": 45,
-   "address": "Lingvägen 104",
-   "pos": {
-    "lat": 59.2623643,
-    "lon": 18.08292
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Sjöstaden",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-sjstaden",
-   "rating": 8.2,
-   "tags": [
-    "amerikansk",
-    "bbq",
-    "burger"
-   ],
-   "estimate": 40,
-   "address": "Lugnets Allé 75",
-   "pos": {
-    "lat": 59.3061374,
-    "lon": 18.107124
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Alvik",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-alvik",
-   "rating": 8.2,
-   "tags": [
-    "amerikansk",
-    "bbq",
-    "burger"
-   ],
-   "estimate": 50,
-   "address": "Gustavslundsvägen 26",
-   "pos": {
-    "lat": 59.3328475,
-    "lon": 17.9822879
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Bastard Burgers Hötorget",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/bastard-burgers-htorget",
-   "rating": 7.8,
-   "tags": [
-    "amerikansk",
-    "bbq",
-    "burger"
-   ],
-   "estimate": 40,
-   "address": "Hötorget 2",
-   "pos": {
-    "lat": 59.334754,
-    "lon": 18.063708
    },
    "seen": "2026-12-23T15:51:02.875Z"
   },
@@ -5502,40 +5738,6 @@
    "seen": "2026-12-23T15:51:02.875Z"
   },
   {
-   "name": "Happy Kebab",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/happy-kebab-sthlm",
-   "rating": null,
-   "tags": [
-    "falafel",
-    "halal",
-    "kebab"
-   ],
-   "estimate": 40,
-   "address": "Hägerstensvägen 131 A,",
-   "pos": {
-    "lat": 59.3054645,
-    "lon": 18.0019685
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
-   "name": "Thai House Wok Hammarby Sjöstad",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/thai-house-wok-hammarby-sjstad",
-   "rating": 7.4,
-   "tags": [
-    "asiatiskt",
-    "curry",
-    "thai"
-   ],
-   "estimate": 40,
-   "address": "Lugnets Allé 67",
-   "pos": {
-    "lat": 59.3054721,
-    "lon": 18.1066173
-   },
-   "seen": "2026-12-23T15:51:02.875Z"
-  },
-  {
    "name": "Espresso House Sickla",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/espresso-house-sickla",
    "rating": 7.8,
@@ -5583,23 +5785,6 @@
    "pos": {
     "lat": 59.2971867,
     "lon": 18.0508693
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
-   "name": "Mae Thai Gullmarsplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/mae-thai-gullmarsplan",
-   "rating": 7.8,
-   "tags": [
-    "asiatiskt",
-    "fried chicken",
-    "fried rice"
-   ],
-   "estimate": 30,
-   "address": "Gullmarsplan 1",
-   "pos": {
-    "lat": 59.2987905,
-    "lon": 18.0797422
    },
    "seen": "2026-12-22T15:53:11.236Z"
   },
@@ -5735,23 +5920,6 @@
    "pos": {
     "lat": 59.31251454,
     "lon": 18.08227718
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
-   "name": "Restaurang Stekpannan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/restaurang-stekpannan-1",
-   "rating": null,
-   "tags": [
-    "italienskt",
-    "medelhavet",
-    "pasta"
-   ],
-   "estimate": 30,
-   "address": "Fatburs Brunnsgata 14 NB",
-   "pos": {
-    "lat": 59.3132903,
-    "lon": 18.0635938
    },
    "seen": "2026-12-22T15:53:11.236Z"
   },
@@ -5924,23 +6092,6 @@
    "seen": "2026-12-22T15:53:11.236Z"
   },
   {
-   "name": "Kajsas på Kajen",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/kajsas-p-kajen",
-   "rating": 9.4,
-   "tags": [
-    "café",
-    "burger",
-    "sallad"
-   ],
-   "estimate": 35,
-   "address": "Tegelviksgatan 68",
-   "pos": {
-    "lat": 59.3082282,
-    "lon": 18.0972177
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
    "name": "Panda Dumplings",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/panda-dumplings",
    "rating": 8.2,
@@ -5958,23 +6109,6 @@
    "seen": "2026-12-22T15:53:11.236Z"
   },
   {
-   "name": "Di Forno",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/di-forno-1",
-   "rating": null,
-   "tags": [
-    "italienskt",
-    "pizza",
-    "medelhavet"
-   ],
-   "estimate": 35,
-   "address": "Bondegatan 112",
-   "pos": {
-    "lat": 59.3124256,
-    "lon": 18.0988736
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
    "name": "Robin Delselius Bageri Sickla",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/robin-delselius-bageri-sickla",
    "rating": null,
@@ -5987,23 +6121,6 @@
    "pos": {
     "lat": 59.3060002,
     "lon": 18.1226951
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
-   "name": "Stigbergets Fot",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/stigbergets-fot",
-   "rating": 8,
-   "tags": [
-    "kyckling",
-    "hamburgare",
-    "mexikansk"
-   ],
-   "estimate": 35,
-   "address": "Götgatan 5",
-   "pos": {
-    "lat": 59.3191149,
-    "lon": 18.0710422
    },
    "seen": "2026-12-22T15:53:11.236Z"
   },
@@ -6072,38 +6189,6 @@
    "pos": {
     "lat": 59.315056,
     "lon": 18.0842052
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
-   "name": "Vår Pizza Västertorp",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/vr-pizza-vstertorp",
-   "rating": 8.2,
-   "tags": [
-    "pizza"
-   ],
-   "estimate": 45,
-   "address": "Störtloppsvägen 12",
-   "pos": {
-    "lat": 59.292488,
-    "lon": 17.968937
-   },
-   "seen": "2026-12-22T15:53:11.236Z"
-  },
-  {
-   "name": "Caffè Nero Alvik",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/caff-nero-alvik",
-   "rating": 7.8,
-   "tags": [
-    "kaffe",
-    "smörgås",
-    "café"
-   ],
-   "estimate": 60,
-   "address": "Gustavslundsvägen 32",
-   "pos": {
-    "lat": 59.3327912,
-    "lon": 17.9816364
    },
    "seen": "2026-12-22T15:53:11.236Z"
   },
@@ -6496,40 +6581,6 @@
    "seen": "2026-12-20T15:52:02.885Z"
   },
   {
-   "name": "Göta Bistro - Stockholm",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/gota-bistro-stockholm",
-   "rating": null,
-   "tags": [
-    "pizza",
-    "sallad",
-    "europeiskt"
-   ],
-   "estimate": 30,
-   "address": "Götgatan 58",
-   "pos": {
-    "lat": 59.31379,
-    "lon": 18.0732564
-   },
-   "seen": "2026-12-20T15:52:02.885Z"
-  },
-  {
-   "name": "Pizza Punks",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/pizza-punkss",
-   "rating": 7.4,
-   "tags": [
-    "europeiskt",
-    "italienskt",
-    "pizza"
-   ],
-   "estimate": 30,
-   "address": "Olaus Magnus väg 17a",
-   "pos": {
-    "lat": 59.2985086,
-    "lon": 18.0894244
-   },
-   "seen": "2026-12-20T15:52:02.885Z"
-  },
-  {
    "name": "Tabbouli Söder",
    "url": "https://wolt.com/sv/swe/stockholm/restaurant/tabbouli-sder",
    "rating": null,
@@ -6560,23 +6611,6 @@
    "pos": {
     "lat": 59.318432,
     "lon": 18.069694
-   },
-   "seen": "2026-12-20T15:52:02.885Z"
-  },
-  {
-   "name": "Brödernas Telefonplan",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/brdernas-telefonplan",
-   "rating": 7.6,
-   "tags": [
-    "bistro",
-    "hamburgare",
-    "glass"
-   ],
-   "estimate": 40,
-   "address": "LM Ericssons väg 26",
-   "pos": {
-    "lat": 59.299035,
-    "lon": 17.995243
    },
    "seen": "2026-12-20T15:52:02.885Z"
   },
@@ -6696,40 +6730,6 @@
     "lon": 18.0313631
    },
    "seen": "2026-12-18T15:39:33.093Z"
-  },
-  {
-   "name": "Margherita Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/margherita-pizzeria-sthlm",
-   "rating": 8.6,
-   "tags": [
-    "italienskt",
-    "pizza",
-    "pasta"
-   ],
-   "estimate": 35,
-   "address": "ÖSTBERGATORGET 19",
-   "pos": {
-    "lat": 59.2887796,
-    "lon": 18.033164
-   },
-   "seen": "2026-12-16T15:38:40.069Z"
-  },
-  {
-   "name": "Kenzo Sushi & Wok",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/osaka-sushi-wok",
-   "rating": 5,
-   "tags": [
-    "asiatiskt",
-    "bowl",
-    "fisk"
-   ],
-   "estimate": 55,
-   "address": "Lomvägen 25",
-   "pos": {
-    "lat": 59.4308146,
-    "lon": 17.9992238
-   },
-   "seen": "2026-12-16T15:38:40.069Z"
   },
   {
    "name": "Sultanens Döner Kebab",
@@ -7148,55 +7148,6 @@
     "lon": 18.0837789
    },
    "seen": "2026-11-26T15:39:50.436Z"
-  },
-  {
-   "name": "Swedish Street Food",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/swedish-street-food",
-   "rating": 8.8,
-   "tags": [
-    "korv"
-   ],
-   "estimate": 30,
-   "address": "Ringvägen 108",
-   "pos": {
-    "lat": 59.3077122,
-    "lon": 18.0778678
-   },
-   "seen": "2026-11-24T15:38:55.884Z"
-  },
-  {
-   "name": "Primo Italia Deli",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/primo-italia-del",
-   "rating": null,
-   "tags": [
-    "burger",
-    "italienskt",
-    "pizza"
-   ],
-   "estimate": 40,
-   "address": "Oppundavägen 4",
-   "pos": {
-    "lat": 59.2724695,
-    "lon": 18.0689028
-   },
-   "seen": "2026-11-24T15:38:55.884Z"
-  },
-  {
-   "name": "Il Molino Pizzeria",
-   "url": "https://wolt.com/sv/swe/stockholm/restaurant/il-molino-pizzeria-sthlm",
-   "rating": 7.8,
-   "tags": [
-    "falafel",
-    "kebab",
-    "pizza"
-   ],
-   "estimate": 35,
-   "address": "Rosenlundsgatan 27",
-   "pos": {
-    "lat": 59.3124656,
-    "lon": 18.0580424
-   },
-   "seen": "2026-11-24T15:38:55.884Z"
   }
  ]
 }
